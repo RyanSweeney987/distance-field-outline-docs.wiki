@@ -12,7 +12,7 @@ I also have a [Patreon](https://www.patreon.com/sweenus987) if you wish to help 
 # Future Development
 * Investigate supportability for 5.0, 5.1 & 5.2
 * Implement an optional system that automatically detects if a given actor (the player character) enters/exits post-process and automatically enables/disables the appropriate distance field pass
-* Add the ability to pass in custom texture/render target to calculate distance field against
+* Add the ability to pass in custom texture/render target to calculate distance field against - good for rain drops?
 
 # Contents
 * [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
