@@ -1,12 +1,20 @@
 # Introduction
 This is the official documentation for the Distance Field Outlines plugin available on the Epic Marketplace. Here you can find information on the setup and usage of the plugin as well as future development plans.
 
-## How It Works
+# How It Works
 In terms of how the plugin works, it creates a custom render pass that starts just before post-processing. In this pass, it gets the outline of the specified stencil and then performs the Jump Flood algorithm to get the Distance Field. The Distance Field is then accessed in a post-process material to create any manner of applicable effects.
 
-# Contents
+# Socials
+Be sure to check out my [YouTube channel](https://youtube.com/@Sweenus987?si=XbtYXxv8JASaEMeb) where I have a devlog on my tower defence game as well as UE5 tutorials.
 
+# Future Development
+* Investigate supportability for 5.0, 5.1 & 5.2
+* Implement an optional system that automatically detects if a given actor (the player character) enters/exits post-process and automatically enables/disables the appropriate distance field pass
+* Add the ability to pass in custom texture/render target to calculate distance field against
+
+# Contents
 * [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
 * [Project Settings]()
 * [Material Expressions]()
 * [Blueprint Functions]()
+* [Profiling]()
