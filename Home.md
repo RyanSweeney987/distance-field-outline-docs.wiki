@@ -5,4 +5,4 @@ This is the official documentation for the Distance Field Outlines plugin availa
 In terms of how the plugin works, it creates a custom render pass that starts just before post-processing. In this pass, it gets the outline of the specified stencil and then performs the Jump Flood algorithm to get the Distance Field. The Distance Field is then accessed in a post-process material to create any manner of applicable effects.
 
 # Contents
-[[/Quick Setup]]
+[[/Quick-Setup]]
