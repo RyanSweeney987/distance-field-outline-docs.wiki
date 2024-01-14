@@ -16,7 +16,7 @@ I also have a [Patreon](https://www.patreon.com/sweenus987) if you wish to help 
 
 # Contents
 * [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
-* [Project Settings]()
+* [Project Settings](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Project-Settings)
 * [Material Expressions]()
 * [Blueprint Functions]()
 * [Profiling]()
