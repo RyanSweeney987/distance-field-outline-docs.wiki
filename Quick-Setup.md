@@ -36,3 +36,5 @@ Set the Distance Field material node values to the appropriate values. Note: The
 ***
 
 Apply to your post-process volume and you're done!
+
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Result.png)
