@@ -6,6 +6,8 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 
 # Socials
 Be sure to check out my [YouTube channel](https://youtube.com/@Sweenus987?si=XbtYXxv8JASaEMeb) where I have a devlog on my tower defence game as well as UE5 tutorials.
+You can find me sharing images of my game development progress on my [Instagram](https://www.instagram.com/sweenus987/).
+I also have a [Patreon](https://www.patreon.com/sweenus987) if you wish to help support the development of the game as well as my other plugin/s whilst gaining access to various code snippets, smaller but potentially helpful plugins and early access to bigger plugins and the game.
 
 # Future Development
 * Investigate supportability for 5.0, 5.1 & 5.2
