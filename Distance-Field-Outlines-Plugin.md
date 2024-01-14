@@ -10,6 +10,8 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 Once enabled, you can set it up by going to Edit > Project Settings > Plugins > Distance Field Outline. Ensuring it's enabled, add an element to the Distance Field Settings array.
 
 The following settings are used by the example materials that come with the plugin - copy and paste these into your DefaultPlugin.ini file
+
+
 `[/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
 bEnable=True
 bAutomaticResize=True
