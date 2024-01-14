@@ -6,3 +6,6 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 
 # Contents
 [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
+[Project Settings]()
+[Material Expressions]()
+[Blueprint Functions]()
