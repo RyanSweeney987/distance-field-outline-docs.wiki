@@ -16,10 +16,10 @@ The following settings are used by the example materials that come with the plug
 bEnable=True
 bAutomaticResize=True
 +DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=DistanceField,MaxPixelDistance=PX_8)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=SinglePixelIn,MaxPixelDistance=PX_Full)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=SinglePixelOut,MaxPixelDistance=PX_Full)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=DoublePixel,MaxPixelDistance=PX_Full)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=DistanceField,MaxPixelDistance=PX_Full)
++DistanceFieldSettings=(bEnable=True,StencilIndex=2,OutlineType=SinglePixelIn,MaxPixelDistance=PX_Full)
++DistanceFieldSettings=(bEnable=True,StencilIndex=3,OutlineType=SinglePixelOut,MaxPixelDistance=PX_Full)
++DistanceFieldSettings=(bEnable=True,StencilIndex=4,OutlineType=DoublePixel,MaxPixelDistance=PX_Full)
++DistanceFieldSettings=(bEnable=True,StencilIndex=5,OutlineType=DistanceField,MaxPixelDistance=PX_Full)
 `
 
 Then create a material that uses the Distance Field material node and make sure the Blendable Location is set to Before Tonemapping to avoid jittering.
