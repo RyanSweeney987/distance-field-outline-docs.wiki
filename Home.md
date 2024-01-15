@@ -14,6 +14,7 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 
 # Future Development
 * Investigate supportability for 5.0, 5.1 & 5.2
+* Test for all platforms
 * Implement an optional system that detects if a given actor (the player character) enters/exits a post-process volume using a material based on the distance field and automatically enables/disables the appropriate distance field pass.
 * Add the ability to pass in custom texture/render target to calculate distance field against - good for raindrops or other fullscreen effects?
 * Add option for 1+JFA variant, as sometimes there are errors but with the cost of an extra pass before the main Jump Flood passes, this error rate could be reduced.
