@@ -1,4 +1,5 @@
 # Distance Field
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/DF_Mat_Expression.png)
 * UV - Vector2
 * Return - Distance Field - Scalar
 * Return - Stencil - Scalar
@@ -16,6 +17,7 @@ The options for Distance Field Side:
 ***
 
 # Pixel Distance
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Pixel_Distance_Mat_Expression.png)
 * Pixel Extent - Scalar
 * Returns - Output - Scalar
 
