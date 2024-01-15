@@ -21,8 +21,8 @@ Here's a breakdown of performance for the various settings as reported by Render
 * 8px - 290μs to 295μs
 * 16px - 392μs to 396μs
 * 32px - 503μs to 506μs
-* 64px - 611 to 615
-* 128px - 703 to 708
-* 256px - 798 to 802
-* 512px - 856 to 861
+* 64px - 611μs to 615μs
+* 128px - 703μs to 708μs
+* 256px - 798μs to 802μs
+* 512px - 856μs to 861μs
 * 1024px - Performance is gained due to the limited resolution, can't do a full test past this
