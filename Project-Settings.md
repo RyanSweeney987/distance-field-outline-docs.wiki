@@ -1,3 +1,5 @@
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
+
 # Enable
 Global enable for the plugin.
 
