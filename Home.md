@@ -20,3 +20,4 @@ I also have a [Patreon](https://www.patreon.com/sweenus987) if you wish to help 
 * [Material Expressions](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Material-Expressions)
 * [Blueprint Functions](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Blueprint-Functions)
 * [Profiling](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Profiling)
+* [Performance](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Performance)
