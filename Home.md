@@ -11,7 +11,7 @@ I also have a [Patreon](https://www.patreon.com/sweenus987) if you wish to help 
 
 # Future Development
 * Investigate supportability for 5.0, 5.1 & 5.2
-* Implement an optional system that detects if a given actor (the player character) enters/exits a post-process volume and automatically enables/disables the appropriate distance field pass
+* Implement an optional system that detects if a given actor (the player character) enters/exits a post-process volume using a material based on the distance field and automatically enables/disables the appropriate distance field pass
 * Add the ability to pass in custom texture/render target to calculate distance field against - good for raindrops or other fullscreen effects?
 
 # Contents
