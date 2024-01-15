@@ -14,7 +14,7 @@ I also have a [Patreon](https://www.patreon.com/sweenus987) if you wish to help 
 * Implement an optional system that detects if a given actor (the player character) enters/exits a post-process volume using a material based on the distance field and automatically enables/disables the appropriate distance field pass.
 * Add the ability to pass in custom texture/render target to calculate distance field against - good for raindrops or other fullscreen effects?
 * Add option for 1+JFA variant, as sometimes there are errors but with the cost of an extra pass before the main Jump Flood passes, this error rate could be reduced.
-* Investigate ways to further improve performance, if any.
+* Investigate ways to further improve performance.
 
 # Content
 * [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
