@@ -6,7 +6,7 @@ Global enable for the plugin.
 ***
 
 # Automatic Resize
-Automatically resize the distance field render target. Can alternatively use the [UpdateResolution]() function found in the subsystem or if in the editor, the refresh icon in the top right
+Automatically resize the distance field render target. Can alternatively use the [UpdateResolution](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Blueprint-Functions#update-resolution) function found in the subsystem or if in the editor, the [refresh icon](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Editor#refresh-render-targets) in the top right
 
 ***
 
