@@ -10,3 +10,4 @@ This downsamples the stencil to create a mask that allows an early exit in the s
 Downscales the entire pass. Performance at the cost of quality.
 
 # Half JFA
+Like downscaling, this reduces the resolution, and increases performance at the cost of quality
