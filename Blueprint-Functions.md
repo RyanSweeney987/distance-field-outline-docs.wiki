@@ -57,11 +57,16 @@ Sets the Distance Field setting at the given index to the provided enabled state
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Has_Enabled_Process_Masks.png)
 * Returns - Boolean
 
+Returns true if any of the Distance Field settings is using a [process mask](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Plugin-Settings#automatic-resize).
+
 ***
 
 # Has Enabled Process Mask
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Has_Enabled_Process_Mask.png)
+* Index - Integer
 * Returns - Boolean
+
+Returns true if the setting at the specified index is using a process mask.
 
 ***
 
@@ -70,3 +75,4 @@ Sets the Distance Field setting at the given index to the provided enabled state
 * Index - Integer
 * Mask Size - EProcessMaskSize
 
+Sets the process mask value on the setting at the specified index.
