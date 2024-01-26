@@ -12,14 +12,15 @@ Once enabled, you can set it up by going to Edit > Project Settings > Plugins > 
 
 The following settings are used by the example materials that come with the plugin - copy and paste these into your DefaultPlugin.ini file
 
-`[/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
+`
+[/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
 bEnable=True
-bAutomaticResize=True
-+DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=DistanceField,MaxPixelDistance=PX_8)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=2,OutlineType=SinglePixelIn,MaxPixelDistance=PX_Full)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=3,OutlineType=SinglePixelOut,MaxPixelDistance=PX_Full)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=4,OutlineType=DoublePixel,MaxPixelDistance=PX_Full)
-+DistanceFieldSettings=(bEnable=True,StencilIndex=5,OutlineType=DistanceField,MaxPixelDistance=PX_Full)
+bAutomaticResize=False
++DistanceFieldSettings=(bEnable=True,StencilIndex=1,OutlineType=DistanceField,ProcessMaskSize=PMS_16,MaxPixelDistance=PX_8,bHalfJFA=False)
++DistanceFieldSettings=(bEnable=True,StencilIndex=2,OutlineType=SinglePixelIn,ProcessMaskSize=PMS_Disabled,MaxPixelDistance=PX_Simple,bHalfJFA=False)
++DistanceFieldSettings=(bEnable=True,StencilIndex=3,OutlineType=SinglePixelOut,ProcessMaskSize=PMS_Disabled,MaxPixelDistance=PX_Simple,bHalfJFA=False)
++DistanceFieldSettings=(bEnable=True,StencilIndex=4,OutlineType=DoublePixel,ProcessMaskSize=PMS_Disabled,MaxPixelDistance=PX_Simple,bHalfJFA=False)
++DistanceFieldSettings=(bEnable=True,StencilIndex=5,OutlineType=DistanceField,ProcessMaskSize=PMS_128,MaxPixelDistance=PX_128,bHalfJFA=True)
 `
 
 Then create a material that uses the Distance Field material node and make sure the Blendable Location is set to Before Tonemapping to avoid jittering.
