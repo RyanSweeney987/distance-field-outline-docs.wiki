@@ -1,18 +1,36 @@
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/All_BP.png)
+
+
 The only blueprint exposed functions are as follows
 
 # Update Resolution
-![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/UpdateResolutionBP.png)
-* Target - DistanceFieldOutlineSubsystem
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Update_Resolution.png)
 * X - Integer
 * Y - Integer
 
-If either X or Y are <= 0, then the current viewport resolution will automatically be used.
+Updates the resolution used for the Distance Field render targets
+
+***
+
+# Refresh Resolution
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Refresh_Resolution.png)
+
+Updates the resolution used for the Distance Field render targets using the current viewport resolution
+
+***
+
+# Is Automatic Resize Enabled
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Is_Automatic_Resize_Enabled.png)
+
+***
+
+# Set Automatic Resize Enabled
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Set_Automatic_Resize.png)
 
 ***
 
 # Is Distance Field Outline Enabled
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Is_Setting_Enabled_BP.png)
-* Target - Self (This is a static method, nothing needs to be passed here)
 * Index - Integer
 * Returns - Boolean
 
@@ -20,11 +38,24 @@ The index points to the settings of the same index in the settings set in Projec
 Returns true if the appropriate Distance Field Outline settings are enabled.
 
 ***
-
-# Toggle Distance Field Outline
+# Set Distance Field Outline Enabled
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Toggle_Setting_Enabled_BP.png)
-* Target - Self (This is a static method, nothing needs to be passed here)
 * Index - Integer
+* Enabled - Boolean
 
-The index points to the settings of the same index in the settings set in Project Settings.
-Toggles the enable value for the appropriate Distance Field Outline settings.
+Sets the Distance Field setting at the given index to the provided enabled state
+
+***
+
+# Has Enabled Process Masks
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Has_Enabled_Process_Masks.png)
+
+***
+
+# Has Enabled Process Mask
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Has_Enabled_Process_Mask.png)
+
+***
+
+# Set Process mask
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Set_Process_Mask.png)
