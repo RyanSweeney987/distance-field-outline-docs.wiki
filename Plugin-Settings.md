@@ -25,5 +25,19 @@ The stencil that is used to generate the distance field.
 * Single Pixel Outside - like above except just outside.
 * Double Pixel - a combination of both single-pixel options.
 
+### Process Mask Size
+By downsampling the stencil buffer, the result can be used to then indicate an early exit for the Distance Field or Simple outline passes. 
+
+Notes: 
+* Each downsample pass also extends the coverage as opposed to being a direct downsample.
+* Low screen resolutions may incur a performance penalty, so test appropriately.
+* If this setting is set on any Distance Field entry, all simple outlines (Single/Double) will automatically use this as the cost would be "free". The value for those will also be set to the lowest value.
+
 ### Max Pixel Distance
-This is an optimisation for the Distance Field outline type. It limits the number of passes and in doing so only creates a distance field that extends the specified distance while improving performance. **Note:** If you pass in a value higher than the screen resolution, it will default to full resolution.
+This is an optimisation for the Distance Field outline type. It limits the number of passes and in doing so only creates a distance field that extends the specified distance while improving performance. 
+
+**Note:** If you pass in a value higher than the screen resolution, it will default to full resolution.
+
+### Half JFA
+This is an optimisation for the Distance Field outline type. The pass is run at half resolution then upscaled and smoothed for the final result.
+Good for soft or extra thick outlines.
