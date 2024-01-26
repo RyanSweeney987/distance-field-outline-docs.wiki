@@ -3,7 +3,7 @@ This is the official documentation for the Distance Field Outlines plugin availa
 
 # Content
 * [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
-* [Project Settings](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Project-Settings)
+* [Plugin Settings](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Plugin-Settings)
 * [Material Expressions](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Material-Expressions)
 * [Blueprint Functions](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Blueprint-Functions)
 * [Profiling](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Profiling)
