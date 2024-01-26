@@ -29,7 +29,6 @@ Returns whether or not [Automatic Resize](https://github.com/RyanSweeney987/dist
 
 # Set Automatic Resize Enabled
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Set_Automatic_Resize.png)
-* Index - Integer
 * Enabled - Boolean
 
 Sets the enabled state of the [Automatic Resize](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Plugin-Settings#automatic-resize) setting.
