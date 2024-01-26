@@ -21,11 +21,18 @@ Updates the resolution used for the Distance Field render targets using the curr
 
 # Is Automatic Resize Enabled
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Is_Automatic_Resize_Enabled.png)
+* Returns - Boolean
+
+Returns whether or not [Automatic Resize](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Plugin-Settings#automatic-resize) is enabled or not
 
 ***
 
 # Set Automatic Resize Enabled
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Set_Automatic_Resize.png)
+* Index - Integer
+* Enabled - Boolean
+
+Sets the enabled state of the [Automatic Resize](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Plugin-Settings#automatic-resize) setting.
 
 ***
 
@@ -49,13 +56,18 @@ Sets the Distance Field setting at the given index to the provided enabled state
 
 # Has Enabled Process Masks
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Has_Enabled_Process_Masks.png)
+* Returns - Boolean
 
 ***
 
 # Has Enabled Process Mask
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Has_Enabled_Process_Mask.png)
+* Returns - Boolean
 
 ***
 
 # Set Process mask
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Set_Process_Mask.png)
+* Index - Integer
+* Mask Size - EProcessMaskSize
+
