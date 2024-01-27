@@ -15,8 +15,7 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 
 # Future Development
 * Investigate supportability for 5.0, 5.1
-* Test for all platforms
-* Implement an optional system that detects if a given actor (the player character) enters/exits a post-process volume using a material based on the distance field and automatically enables/disables the appropriate distance field pass. May also look at a shader/compute shader way of implementing this so that the cost is marginally included in the render pass.
+* Test for all platforms.
 * Add the ability to pass in custom texture/render target to calculate distance field against - good for raindrops or other fullscreen effects?
 * Investigate ways to further improve performance. Such as using compute shaders.
 
