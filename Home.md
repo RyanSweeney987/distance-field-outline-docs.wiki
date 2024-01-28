@@ -21,7 +21,7 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 
 # Demo
 Windows will complain about the exe present in the demo. Be sure to scan the extracted folder with anti-virus/malware software to double-check.
-[Download ZIP from Mega](https://mega.nz/file/kntySJSZ#kvEMcZcM4hpMY9EetvFBaTwRKlRkroQZLkewQnJzBWI)
+[Download ZIP from Mega](https://mega.nz/file/E6lwXCoR#JvM1V_X3Q0_8hH1xYqb3C8zyxQFiEZObVcxhTHrKG_0)
 
 # Socials
 Be sure to check out my [YouTube channel](https://youtube.com/@Sweenus987?si=XbtYXxv8JASaEMeb) where I have a devlog on my tower defence game as well as UE5 tutorials.
