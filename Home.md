@@ -20,7 +20,7 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 * Investigate supportability for 5.0, 5.1
 * Test for all platforms.
 * Tool to take in a bitmask (black and white texture) and output a distance field texture.
-* Add the ability to pass in custom texture/render target to calculate distance field against - good for raindrops or other fullscreen effects?
+* Add the ability to pass in render target to create the distance field against - good for raindrops or other fullscreen effects?
 * Investigate ways to further improve performance. Such as using compute shaders.
 
 # Demo
