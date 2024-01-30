@@ -1,6 +1,9 @@
 # Introduction
 This is the official documentation for the Distance Field Outlines plugin available on the Epic Marketplace. Here you can find information on the setup and usage of the plugin as well as future development plans.
 
+# Where to Buy
+You can find the plugin on the Epic Marketplace [here](https://www.unrealengine.com/marketplace/en-US/product/429eac200faf4cb4ac3a0b96cd92bdaf).
+
 # Content
 * [Quick Setup](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Quick-Setup)
 * [Plugin Settings](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Plugin-Settings)
