@@ -1,5 +1,5 @@
 # 1.2 - In Development
-* Added automatic toggling of render passes based on the stencil values existing in the previous frame/s
+* Added automatic toggling of render passes based on the stencil values existing in the previous frame
 
 # 1.1 - Released
 * Added optimisations, Max Process Distance & Half JFA
