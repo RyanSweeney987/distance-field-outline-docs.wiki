@@ -22,7 +22,8 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 * Tool to take in a bitmask (black and white texture) and output a distance field texture.
 * Add the ability to pass in render target to create the distance field against - good for raindrops or other fullscreen effects?
 * Investigate ways to further improve performance. Such as using compute shaders.
-* Game thread ran compute shader that can take in an array of values to generate a distance field from for non-texture use cases
+* Game thread ran compute shader that can take in an array of values to generate a distance field from non-texture use cases
+* Allow access to the process mask in materials to allow for material cost improvements
 
 # Demo
 Windows will complain about the exe present in the demo. Be sure to scan the extracted folder with anti-virus/malware software to double-check.
