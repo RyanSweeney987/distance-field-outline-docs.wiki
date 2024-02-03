@@ -14,12 +14,12 @@ I've performed some rudimentary performance testing. The setup is 1 object with 
 
 ## Simple Outlines - Single & 4 Unique Outlines
 From left to right, Simple unoptimised, Simple optimised, 4 Simple unoptimised, 4 Simple optimised outlines.
-![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/SimpleMetrics.png)
 
 ## Distance Field - Single
 From left to right, Distance Field unoptimised, Distance Field optimised, Distance Field optimised at half res
-![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/DFMetrics.png)
 
 ## Distance Field - 4 Unique Outlines
 From left to right, 4 Distance Field unoptimised, 4 Distance Field optimised, 4 Distance Field optimised at half res
-![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/DFMultiMetrics.png)
