@@ -12,6 +12,8 @@ This reduces the resolution by half and increases performance at the cost of qua
 # Performance Testing
 I've performed some rudimentary performance testing. The setup is 1 object with a simple outline (single inside/outside or double) or 1 object with a distance field outline both with and without any of the optimisation options. And then the same again with 4 objects and 4 unique outlines active at the same time.
 
+There should be some more performance gains with version 1.2!
+
 ## Simple Outlines - Single & 4 Unique Outlines
 From left to right, Simple unoptimised, Simple optimised, 4 Simple unoptimised, 4 Simple optimised outlines.
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/SimpleMetrics.png)
