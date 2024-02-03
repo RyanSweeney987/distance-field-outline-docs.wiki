@@ -14,6 +14,8 @@ I've performed some rudimentary performance testing. The setup is 1 object with 
 
 There should be some more performance gains with version 1.2!
 
+The method of capture was capturing the frame with RenderDoc and using the timing function, hitting the timing function several times to get a rough middle value.
+
 ## Simple Outlines - Single & 4 Unique Outlines
 From left to right, Simple unoptimised, Simple optimised, 4 Simple unoptimised, 4 Simple optimised outlines.
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/SimpleMetrics.png)
