@@ -29,6 +29,9 @@ In terms of how the plugin works, it creates a custom render pass that starts ju
 Windows will complain about the exe present in the demo. Be sure to scan the extracted folder with anti-virus/malware software to double-check.
 [Download ZIP from Mega](https://mega.nz/file/BydnTTAD#2dwrfuCcnLax8lwi_Hc7nqpio-AW_7KzEhvM8MJigXU)
 
+# Sources
+Find all the sources [here.](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Sources)
+
 # Socials
 Be sure to check out my [YouTube channel](https://youtube.com/@Sweenus987?si=XbtYXxv8JASaEMeb) where I have a devlog on my tower defence game as well as UE5 tutorials.
 You can find me sharing images of my game development progress on my [Instagram](https://www.instagram.com/sweenus987/).
