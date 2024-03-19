@@ -6,6 +6,7 @@
 * Refactored the process mask creation to improve maintainability
 * Will add an option to use a render target instead of a stencil as a source
 * Experiment with stencil pre-processing options for example: edge detection on the depth mask related to a stencil value so inside outlines can be created
+* Look at adding the option to specify a range of stencil values to be included in a single pass
 
 # 1.1 - Released
 * Added optimisations, Max Process Distance & Half JFA
