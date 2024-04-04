@@ -7,6 +7,7 @@
 * Added checkerboard rendering as an optimisation method (works similar to Half JFA but less aggressive) - improves performance at the cost of accuracy
 * Added option to scale the render target up to 1/8th of the base resolution - improves performance at the cost of quality
 * Added option to specify a group of stencils that can be merged for a single distance field outline
+* Compile for UE 5.4 support
 
 ----- TODO -----
 * Add an option to use a render target instead of a stencil as a source
