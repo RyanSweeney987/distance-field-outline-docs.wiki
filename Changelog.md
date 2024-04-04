@@ -9,13 +9,20 @@
 * Added option to specify a group of stencils that can be merged for a single distance field outline
 * Compile for UE 5.4 support
 
+----- BREAKING CHANGES -----
+* Config for distance field array elements renamed from "DistanceFieldSettings" to "DistanceFieldConfigs" to better reflect naming.
+
 ----- TODO -----
 * Add an option to use a render target instead of a stencil as a source
 * Experiment with stencil pre-processing options for example: edge detection on the depth mask related to a stencil value so inside outlines can be created
 
+-------------------------------------------------------------------------------------------
+
 # 1.1 - Released
 * Added optimisations, Max Process Distance & Half JFA
 * Added more BP functions to change the settings from the game thread
+
+-------------------------------------------------------------------------------------------
 
 # 1.0
 Initial release-ready product
