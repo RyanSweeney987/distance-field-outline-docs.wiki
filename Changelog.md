@@ -8,14 +8,15 @@
 * Added option to scale the render target down to 1% of the base resolution - improves performance at the cost of quality
 * Added option to specify a group of stencils that can be merged for a single distance field outline
 * Compile for UE 5.4 support
+* Added option to use a render target instead of a stencil as a source
 
 ----- BREAKING CHANGES -----
 * Config for distance field array elements renamed from "DistanceFieldSettings" to "DistanceFieldConfigs" to better reflect naming.
 
 ----- TODO -----
-* Add ability to run every 2nd frame - useful for glows or lower quality effects that don't need to be updated every frame - can also perform tick-tocking of passes to reduce overall overhead
-* Add an option to use a render target instead of a stencil as a source
+* Experiment ability to run every 2nd frame - useful for glows or lower quality effects that don't need to be updated every frame - can also perform tick-tocking of passes to reduce overall overhead
 * Experiment with stencil pre-processing options for example: edge detection on the depth mask related to a stencil value so inside outlines can be created
+* General bug fixes
 
 -------------------------------------------------------------------------------------------
 
