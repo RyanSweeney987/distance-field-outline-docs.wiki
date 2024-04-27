@@ -7,16 +7,19 @@
 * Added checkerboard rendering as an optimisation method (works similar to Half JFA but less aggressive) - improves performance at the cost of accuracy
 * Added option to scale the render target down to 1% of the base resolution - improves performance at the cost of quality
 * Added option to specify a group of stencils that can be merged for a single distance field outline
-* Compile for UE 5.4 support
+* Supports UE 5.4
 * Added option to use a render target instead of a stencil as a source
 
 ----- BREAKING CHANGES -----
 * Config for distance field array elements renamed from "DistanceFieldSettings" to "DistanceFieldConfigs" to better reflect naming.
 
------ TODO -----
-* Experiment ability to run every 2nd frame - useful for glows or lower quality effects that don't need to be updated every frame - can also perform tick-tocking of passes to reduce overall overhead
-* Experiment with stencil pre-processing options for example: edge detection on the depth mask related to a stencil value so inside outlines can be created
-* General bug fixes
+----- INVESTIGATE -----
+* If there's any issues with motion blur and the motion vector buffer
+
+----- EXPERIMENTING -----
+* Preprocess the depth for the stencil with an edge detection kernel so that any internal 2lines may be found
+* Optimisation to allow it to run every 'n' frames or at a target 'n' frame rate
+* Allow render target sources to have on-demand updating
 
 -------------------------------------------------------------------------------------------
 
