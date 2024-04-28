@@ -1,4 +1,4 @@
-# 1.2 - In Development - Targeted mid May 2024
+# 1.2 - In Development - Targeted Mid May 2024
 * Added automatic toggling of render passes based on the stencil values existing in the frame - Active Stencil Check
 * Added performance improvement option for distance fields - half the pixels get processed
 * Added process mask to distance field output texture to help improve the performance of post-process materials
