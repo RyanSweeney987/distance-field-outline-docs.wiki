@@ -14,16 +14,16 @@ You can find the plugin on the Epic Marketplace [here](https://www.unrealengine.
 * [Changelog](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Changelog)
 
 # How It Works
-In terms of how the plugin works, it creates a custom render pass that starts just before post-processing. In this pass, it gets the outline of the specified stencil and then performs the Jump Flood algorithm to get the Distance Field. The Distance Field is then accessed in a post-process material to create any manner of applicable effects.
+Regarding how the plugin works, it creates a custom render pass that starts just before post-processing. In this pass, it gets the outline of the specified stencil and then performs the Jump Flood algorithm to get the Distance Field. The Distance Field is then accessed in a post-process material to create any manner of applicable effects.
 
 # Future Development
 * Investigate supportability for 5.0, 5.1
 * Test for all platforms.
-* Tool to take in a bitmask (black and white texture) and output a distance field texture.
-* Add the ability to pass in render target to create the distance field against - good for raindrops or other fullscreen effects?
-* Investigate ways to further improve performance. Such as using compute shaders.
-* Game thread ran compute shader that can take in an array of values to generate a distance field from non-texture use cases
-* Allow access to the process mask in materials to allow for material cost improvements
+* Move to FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
+* Included in 1.2 - Add the ability to pass in render target to create the distance field against - good for raindrops or other fullscreen effects?
+* Included in 1.2 - Investigate ways to further improve performance. Such as using compute shaders.
+* Move to FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field from non-texture use cases
+* Included in 1.2 - Allow access to the process mask in materials to allow for material cost improvements
 
 # Demo
 Windows will complain about the exe present in the demo. Be sure to scan the extracted folder with anti-virus/malware software to double-check.
