@@ -9,6 +9,7 @@
 * Added option to specify a group of stencils that can be merged for a single distance field outline
 * Supports UE 5.4
 * Added option to use a render target instead of a stencil as a source
+* Can now render every frame, at a targeted frame rate or completely on demand
 
 ----- BREAKING CHANGES -----
 * Config for distance field array elements renamed from "DistanceFieldSettings" to "DistanceFieldConfigs" to better reflect naming.
@@ -18,8 +19,7 @@
 
 ----- EXPERIMENTING -----
 * Preprocess the depth for the stencil with an edge detection kernel so that any internal 2lines may be found
-* Optimisation to allow it to run every 'n' frames or at a target 'n' frame rate
-* Allow render target sources to have on-demand updating
+
 
 -------------------------------------------------------------------------------------------
 
