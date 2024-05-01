@@ -11,8 +11,10 @@
 * Added option to use a render target instead of a stencil as a source
 * Can now render every frame, at a targeted frame rate or completely on demand
 
------ BREAKING CHANGES -----
-* Config for distance field array elements renamed from "DistanceFieldSettings" to "DistanceFieldConfigs" to better reflect naming.
+----- (POTENTIALLY) BREAKING CHANGES -----
+* Changes to config settings include the name along with more values - Fix: Recreate settings
+* Removed Single In, Single Out and Double. Replaced with Simple. To get Single In, Out or Double use OutlineSide on the Distance Field Material node. - Fix: Recreate material node
+* Changed DistanceFieldSide in the Distance Field Material node to OutlineSide. May cause errors. - Fix: Recreate material node
 
 ----- INVESTIGATE -----
 * If there's any issues with motion blur and the motion vector buffer
