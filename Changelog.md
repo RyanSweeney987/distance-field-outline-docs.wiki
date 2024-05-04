@@ -10,6 +10,7 @@
 * Supports UE 5.4
 * Added option to use a render target instead of a stencil as a source
 * Can now render every frame, at a targeted frame rate or completely on demand
+* Improved example materials making them simpler
 
 ----- (POTENTIALLY) BREAKING CHANGES -----
 * Changes to config settings include the name along with more values - Fix: Recreate settings
