@@ -18,10 +18,10 @@
 * Changed DistanceFieldSide in the Distance Field Material node to OutlineSide. May cause errors. - Fix: Recreate material node
 
 ----- INVESTIGATE -----
-* If there's any issues with motion blur and the motion vector buffer
+* If there are any issues with motion blur and the motion vector buffer - None
 
 ----- EXPERIMENTING -----
-* Preprocess the depth for the stencil with an edge detection kernel so that any internal 2lines may be found
+* Preprocess the depth for the stencil with an edge detection kernel so that any internal lines may be found
 
 
 -------------------------------------------------------------------------------------------
