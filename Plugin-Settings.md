@@ -28,9 +28,9 @@ Enum that selects which source to use for the creation of the distance fields
 * Stencil
 * Render Target
 
-### (Outline Source - Stencil) Stencil Source Config
+### Stencil Source Config - Shown if _Outline Source_ is _Stencil_
 
-### (Outline Source - Render Target) Render Target Source Config
+### Render Target Source Config - Shown if _Outline Source_ is _Render Target_
 
 ### Outline Type
 * Simple
@@ -38,7 +38,25 @@ Enum that selects which source to use for the creation of the distance fields
 
 ### Update Frequency
 
-### Distance Field Config
+### Distance Field Config - Shown only if _Outline Type_ is _Distance Field_
+
+#### Extra Passes
+
+#### Smooth Pass
+
+#### Process Mask Size
+
+#### Max Pixel Distance
+
+#### Optimisation Method
+
+#### Scaling Config
+
+##### Downsample Scale
+
+##### Scaling Sample Filter
+
+##### Scaling Threshold
 
 # v1.1 Settings
 
