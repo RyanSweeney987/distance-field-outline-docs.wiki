@@ -10,6 +10,12 @@ Automatically resize the distance field render target. Can alternatively use the
 
 ***
 
+### 1.2 Settings ###
+
+
+
+### 1.1 Settings ###
+
 # Distance Field settings
 This array sets up which stencils to use and what kind of outline type is required.
 
@@ -41,3 +47,6 @@ This is an optimisation for the Distance Field outline type. It limits the numbe
 ### Half JFA
 This is an optimisation for the Distance Field outline type. The pass is run at half resolution then upscaled and smoothed for the final result.
 Good for soft or extra thick outlines.
+
+
+
