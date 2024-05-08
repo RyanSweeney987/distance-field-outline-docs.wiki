@@ -1,6 +1,6 @@
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
 
-# 1.2 Settings
+# v1.2 Settings
 
 ## Enable
 Global enable for the plugin.
@@ -40,7 +40,7 @@ Enum that selects which source to use for the creation of the distance fields
 
 ### Distance Field Config
 
-# 1.1 Settings
+# v1.1 Settings
 
 ## Enable
 Global enable for the plugin.
