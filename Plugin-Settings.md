@@ -1,20 +1,56 @@
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
 
-# Enable
+# 1.2 Settings
+
+## Enable
 Global enable for the plugin.
 
 ***
 
-# Automatic Resize
+## Automatic Resize
 Automatically resize the distance field render target. Can alternatively use the [UpdateResolution](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Blueprint-Functions#update-resolution) function found in the subsystem or if in the editor, the [refresh icon](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Editor#refresh-render-targets) in the top right
 
 ***
 
-# 1.2 Settings
+## Active Stencil Check
+Runs an extra pass to automatically detect what stencils are present in the viewport. Distance Fields that use a render target as a source are exempt from this.
 
+***
 
+## Distance Field Configs (Array)
+This array sets up which stencils to use and what kind of outline type is required.
+
+### Enable
+Local enable for the specific distance field pass.
+
+### Outline Source
+Enum that selects which source to use for the creation of the distance fields
+* Stencil
+* Render Target
+
+### (Outline Source - Stencil) Stencil Source Config
+
+### (Outline Source - Render Target) Render Target Source Config
+
+### Outline Type
+* Simple
+* Distance Field
+
+### Update Frequency
+
+### Distance Field Config
 
 # 1.1 Settings
+
+## Enable
+Global enable for the plugin.
+
+***
+
+## Automatic Resize
+Automatically resize the distance field render target. Can alternatively use the [UpdateResolution](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Blueprint-Functions#update-resolution) function found in the subsystem or if in the editor, the [refresh icon](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Editor#refresh-render-targets) in the top right
+
+***
 
 ## Distance Field settings
 This array sets up which stencils to use and what kind of outline type is required.
