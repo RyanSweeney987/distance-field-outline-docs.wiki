@@ -10,13 +10,13 @@ Automatically resize the distance field render target. Can alternatively use the
 
 ***
 
-# 1.2 Settings #
+# 1.2 Settings
 
 
 
-# 1.1 Settings #
+# 1.1 Settings
 
-# Distance Field settings
+## Distance Field settings
 This array sets up which stencils to use and what kind of outline type is required.
 
 ### Enable
