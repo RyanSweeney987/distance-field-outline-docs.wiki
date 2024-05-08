@@ -17,7 +17,7 @@ Runs an extra pass to automatically detect what stencils are present in the view
 
 ***
 
-## Distance Field Configs (Array)
+## Distance Field Configs
 This array sets up which stencils to use and what kind of outline type is required.
 
 ### Enable
@@ -28,17 +28,31 @@ Enum that selects which source to use for the creation of the distance fields
 * Stencil
 * Render Target
 
-### Stencil Source Config - Shown if _Outline Source_ is _Stencil_
+### Stencil Source Config
+Shown if _Outline Source_ is _Stencil_
 
-### Render Target Source Config - Shown if _Outline Source_ is _Render Target_
+#### Use Stencil Group?
+
+#### Stencil (Group) Index
+
+### Render Target Source Config
+Shown if _Outline Source_ is _Render Target_
+
+#### Source Texture
+
+#### Source Process Mask Texture
 
 ### Outline Type
 * Simple
 * Distance Field
 
 ### Update Frequency
+* Every Frame
+* Target Frame Rate
+* On Demand
 
-### Distance Field Config - Shown only if _Outline Type_ is _Distance Field_
+### Distance Field Config
+Shown only if _Outline Type_ is _Distance Field_
 
 #### Extra Passes
 
@@ -49,12 +63,18 @@ Enum that selects which source to use for the creation of the distance fields
 #### Max Pixel Distance
 
 #### Optimisation Method
+* None
+* Half JFA
+* Checkerboard JFA
 
 #### Scaling Config
 
 ##### Downsample Scale
 
 ##### Scaling Sample Filter
+* Nearest
+* Bi-linear
+* Tri-linear
 
 ##### Scaling Threshold
 
