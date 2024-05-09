@@ -28,55 +28,86 @@ Enum that selects which source to use for the creation of the distance fields
 * Stencil
 * Render Target
 
+***
+
 ### Stencil Source Config
-Shown if _Outline Source_ is _Stencil_
+Shown if _Outline Source_ is _Stencil_. The stencil in question is the depth/stencil buffer. 
 
 #### Use Stencil Group?
+Whether or not to use a specified stencil group.
 
 #### Stencil (Group) Index
+The index of the stencil to use or the index of the stencil group if enabled.
+
+***
 
 ### Render Target Source Config
-Shown if _Outline Source_ is _Render Target_
+Shown if _Outline Source_ is _Render Target_. The render target is a render target asset that can be selected in the content window.
 
 #### Source Texture
+The source texture is what will be used for the creation of the distance field. Similar to the stencil. This needs to be a solid colour on the red channel.
 
 #### Source Process Mask Texture
+An optional process mask that can be used to dictate which pixels to be calculated. It can help improve the performance.
 
 ### Outline Type
 * Simple
 * Distance Field
+
+Simple - outline is your standard 2px outline. It's much faster than the distance field however you can't do too much with it.
+Distance Field - outline is the core purpose of this plugin.
 
 ### Update Frequency
 * Every Frame
 * Target Frame Rate
 * On Demand
 
+Every Frame - updates the distance fields on every frame that gets rendered.
+Target Frame Rate - updates based on the target frame rate in seconds. This is calculated based on the render pass and only runs an update when the current elapsed time is greater than the target rate.
+On Demand - requires an update request. More useful for offline situations or any situation where the update might not occur more than once a second.
+
+***
+
 ### Distance Field Config
-Shown only if _Outline Type_ is _Distance Field_
+Shown only if _Outline Type_ is _Distance Field_. The general configuration settings for a distance field outline.
 
 #### Extra Passes
+Specifies the number of extra passes to render. Generally, this should be fine at 0 but if a little extra quality is needed, this can be increased.
 
 #### Smooth Pass
+Runs an extra pass that performs a simple box blur on the distance field.
 
 #### Process Mask Size
+By downsampling the stencil buffer, the result can be used to then indicate an early exit for the Distance Field or Simple outline passes. 
 
 #### Max Pixel Distance
+Limits the number of passes and in doing so only creates a distance field that extends the specified distance while improving performance. 
+**Note:** If you pass in a value higher than the screen resolution, it will default to full resolution.
 
 #### Optimisation Method
 * None
 * Half JFA
 * Checkerboard JFA
 
+None - Standard passes
+Half JFA - cuts the number of pixels processed by 75% and thus improves performance albeit at the cost of accuracy. The accuracy closer to the line edge gets worse but is fine at larger distances.
+Checkerboard JFA - Like the half JFA this only cuts down the pixels processed by 50%.
+
 #### Scaling Config
+Options for downscaling the distance field outline. This can work alongside the optimisations however they perform after the downscaling.
 
 ##### Downsample Scale
+Percentage of the full resolution - 1 being 100%
 
 ##### Scaling Sample Filter
 * Nearest
 * Bi-linear
 * Tri-linear
 
+How to sample the downscaled texture during the initial outline (distance field seeding) operation. 
+
 ##### Scaling Threshold
+Used for the distance from the target value (1 if using a render target or the stencil value if using the stencil buffer as a source) both above and below. Can shift the edge inwards or outwards.
 
 # v1.1 Settings
 
