@@ -18,10 +18,10 @@
 * Changed DistanceFieldSide in the Distance Field Material node to OutlineSide. May cause errors. - Fix: Recreate material node
 
 ----- INVESTIGATE -----
-* If there are any issues with motion blur and the motion vector buffer - None
+* If there are any issues with motion blur and the motion vector buffer - Ghosting caused by TAA
 
 ----- EXPERIMENTING -----
-* Preprocess the depth for the stencil with an edge detection kernel so that any internal lines may be found
+* Preprocess the depth for the stencil with an edge detection kernel so that any internal lines may be found - would require new passes
 
 
 -------------------------------------------------------------------------------------------
