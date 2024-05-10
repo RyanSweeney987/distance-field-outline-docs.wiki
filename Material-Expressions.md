@@ -3,11 +3,11 @@
 * UV - Vector2
 * Return - Distance Field - Scalar
 * Return - Stencil - Scalar
+* Return - Process Mask - Scalar
 
 This material expression allows you to easily access the distance field with various options which are as follows:
-* Selected Outline Settings - READONLY fields that show the settings selected with the Distance Field Index value.
 * Distance Field Index - the settings index found in Project Settings.
-* Distance Field Side - ENABED ONLY IF SELECTED SETTINGS OUTLINE TYPE IS DISTANCE FIELD - sets the distance field values so that they either cross the edge or sit on either side. The edge is determined by the stencil which can also be accessed in the expression.
+* Outline Side - sets the distance field values so that they either cross the edge or sit on either side. The edge is determined by the stencil which can also be accessed in the expression.
 
 The Distance Field returned value is the sampled result and the Stencil is the sampled stencil value.
 
