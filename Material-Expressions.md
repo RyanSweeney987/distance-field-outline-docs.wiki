@@ -1,5 +1,5 @@
 # Distance Field
-![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/DF_Mat_Expression.png)
+![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Material_Node_Updated.png)
 * UV - Vector2
 * Return - Distance Field - Scalar
 * Return - Stencil - Scalar
