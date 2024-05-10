@@ -109,7 +109,7 @@ How to sample the downscaled texture during the initial outline (distance field 
 #### --- Scaling Threshold
 Used for the distance from the target value (1 if using a render target or the stencil value if using the stencil buffer as a source) both above and below. Can shift the edge inwards or outwards.
 
-## -- Stencil Groups
+# - Stencil Groups
 Each stencil group represents individual stencil values. When grouped and used, the first value in the group is what all the values in the group will be set to. Example: group [1, 2, 5, 7] and [3, 6, 9, 10] any pixels with a stencil value represented by these groups will be set to 1 and 3 respectively.
 
 # v1.1 Settings
