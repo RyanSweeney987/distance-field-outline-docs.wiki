@@ -20,44 +20,44 @@ Runs an extra pass to automatically detect what stencils are present in the view
 # Distance Field Configs
 This array sets up which stencils to use and what kind of outline type is required.
 
-## Enable
+## - Enable
 Local enable for the specific distance field pass.
 
-## Outline Source
+## - Outline Source
 Enum that selects which source to use for the creation of the distance fields
 * Stencil
 * Render Target
 
 ***
 
-## Stencil Source Config
+## - Stencil Source Config
 Shown if _Outline Source_ is _Stencil_. The stencil in question is the depth/stencil buffer. 
 
-### Use Stencil Group?
+### -- Use Stencil Group?
 Whether or not to use a specified stencil group.
 
-### Stencil (Group) Index
+### -- Stencil (Group) Index
 The index of the stencil to use or the index of the stencil group if enabled.
 
 ***
 
-## Render Target Source Config
+## - Render Target Source Config
 Shown if _Outline Source_ is _Render Target_. The render target is a render target asset that can be selected in the content window.
 
-### Source Texture
+### -- Source Texture
 The source texture is what will be used for the creation of the distance field. Similar to the stencil. This needs to be a solid colour on the red channel.
 
-### Source Process Mask Texture
+### -- Source Process Mask Texture
 An optional process mask that can be used to dictate which pixels to be calculated. It can help improve the performance.
 
-## Outline Type
+## - Outline Type
 * Simple
 * Distance Field
 
 Simple - outline is your standard 2px outline. It's much faster than the distance field however you can't do too much with it.
 Distance Field - outline is the core purpose of this plugin.
 
-## Update Frequency
+## - Update Frequency
 * Every Frame
 * Target Frame Rate
 * On Demand
@@ -68,23 +68,23 @@ On Demand - requires an update request. More useful for offline situations or an
 
 ***
 
-## Distance Field Config
+## - Distance Field Config
 Shown only if _Outline Type_ is _Distance Field_. The general configuration settings for a distance field outline.
 
-### Extra Passes
+### -- Extra Passes
 Specifies the number of extra passes to render. Generally, this should be fine at 0 but if a little extra quality is needed, this can be increased.
 
-### Smooth Pass
+### -- Smooth Pass
 Runs an extra pass that performs a simple box blur on the distance field.
 
-### Process Mask Size
+### -- Process Mask Size
 By downsampling the stencil buffer, the result can be used to then indicate an early exit for the Distance Field or Simple outline passes. 
 
-### Max Pixel Distance
+### -- Max Pixel Distance
 Limits the number of passes and in doing so only creates a distance field that extends the specified distance while improving performance. 
 **Note:** If you pass in a value higher than the screen resolution, it will default to full resolution.
 
-### Optimisation Method
+### -- Optimisation Method
 * None
 * Half JFA
 * Checkerboard JFA
@@ -93,23 +93,23 @@ None - Standard passes
 Half JFA - cuts the number of pixels processed by 75% and thus improves performance albeit at the cost of accuracy. The accuracy closer to the line edge gets worse but is fine at larger distances.
 Checkerboard JFA - Like the half JFA this only cuts down the pixels processed by 50%.
 
-### Scaling Config
+### --Scaling Config
 Options for downscaling the distance field outline. This can work alongside the optimisations however they perform after the downscaling.
 
-#### Downsample Scale
+#### --- Downsample Scale
 Percentage of the full resolution - 1 being 100%
 
-#### Scaling Sample Filter
+#### --- Scaling Sample Filter
 * Nearest
 * Bi-linear
 * Tri-linear
 
 How to sample the downscaled texture during the initial outline (distance field seeding) operation. 
 
-#### Scaling Threshold
+#### --- Scaling Threshold
 Used for the distance from the target value (1 if using a render target or the stencil value if using the stencil buffer as a source) both above and below. Can shift the edge inwards or outwards.
 
-## Stencil Groups
+## -- Stencil Groups
 Each stencil group represents individual stencil values. When grouped and used, the first value in the group is what all the values in the group will be set to. Example: group [1, 2, 5, 7] and [3, 6, 9, 10] any pixels with a stencil value represented by these groups will be set to 1 and 3 respectively.
 
 # v1.1 Settings
