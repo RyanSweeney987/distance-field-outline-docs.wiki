@@ -1,5 +1,10 @@
 Calculating the Distance Field is rather expensive, as such I've added a few ways to optimise the process.
 
+# V 1.2
+In progress
+
+# V 1.1
+
 # Max Pixel Distance
 This reduces the number of passes performed. If you only need say, an outline 24px thick, then you don't need to run the full JFA set of passes. You can start with a step size of 32px and this means you can still get a distance field but only up to the distance specified. It is highly recommended to use this.
 
