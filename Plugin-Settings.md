@@ -19,8 +19,8 @@ Local enable for the specific distance field pass.
 
 ## - Outline Source
 Enum that selects which source to use for the creation of the distance fields
-* Stencil
-* Render Target
+* **Stencil**
+* **Render Target**
 
 ## - Stencil Source Config
 Shown if _Outline Source_ is _Stencil_. The stencil in question is the depth/stencil buffer. 
@@ -41,20 +41,13 @@ The source texture is what will be used for the creation of the distance field. 
 An optional process mask that can be used to dictate which pixels to be calculated. It can help improve the performance.
 
 ## - Outline Type
-* Simple
-* Distance Field
-
-Simple - outline is your standard 2px outline. It's much faster than the distance field however you can't do too much with it.
-Distance Field - outline is the core purpose of this plugin.
+* **Simple** - outline is your standard 2px outline. It's much faster than the distance field however you can't do too much with it. It uses the distance field texture but only has values of 0 for the edge and 1 everywhere else.
+* **Distance Field** - generates the proper distance field. Values range from 0 (the edge) to 1, the furthest in UV space.
 
 ## - Update Frequency
-* Every Frame
-* Target Frame Rate
-* On Demand
-
-Every Frame - updates the distance fields on every frame that gets rendered.
-Target Frame Rate - updates based on the target frame rate in seconds. This is calculated based on the render pass and only runs an update when the current elapsed time is greater than the target rate.
-On Demand - requires an update request. More useful for offline situations or any situation where the update might not occur more than once a second.
+* **Every Frame** - updates the distance fields on every frame that gets rendered.
+* **Target Frame Rate** - updates based on the target frame rate in seconds. This is calculated based on the render pass and only runs an update when the current elapsed time is greater than the target rate.
+* **On Demand** - requires an update request. More useful for offline situations or any situation where the update might not occur more than once a second.
 
 ## - Distance Field Config
 Shown only if _Outline Type_ is _Distance Field_. The general configuration settings for a distance field outline.
@@ -73,13 +66,9 @@ Limits the number of passes and in doing so only creates a distance field that e
 **Note:** If you pass in a value higher than the screen resolution, it will default to full resolution.
 
 ### -- Optimisation Method
-* None
-* Half JFA
-* Checkerboard JFA
-
-None - Standard passes
-Half JFA - cuts the number of pixels processed by 75% and thus improves performance albeit at the cost of accuracy. The accuracy closer to the line edge gets worse but is fine at larger distances.
-Checkerboard JFA - Like the half JFA this only cuts down the pixels processed by 50%.
+* **None** - Standard passes
+* **Half JFA** - cuts the number of pixels processed by 75% and thus improves performance albeit at the cost of accuracy. The accuracy closer to the line edge is worse but is fine at larger distances.
+* **Checkerboard JFA** - Like the half JFA this only cuts down the pixels processed by 50%.
 
 ### --Scaling Config
 Options for downscaling the distance field outline. This can work alongside the optimisations however they perform after the downscaling.
@@ -88,9 +77,9 @@ Options for downscaling the distance field outline. This can work alongside the 
 Percentage of the full resolution - 1 being 100%
 
 #### --- Scaling Sample Filter
-* Nearest
-* Bi-linear
-* Tri-linear
+* **Nearest**
+* **Bi-linear**
+* **Tri-linear**
 
 How to sample the downscaled texture during the initial outline (distance field seeding) operation. 
 
