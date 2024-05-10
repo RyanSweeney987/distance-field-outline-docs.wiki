@@ -22,8 +22,6 @@ Enum that selects which source to use for the creation of the distance fields
 * Stencil
 * Render Target
 
-***
-
 ## - Stencil Source Config
 Shown if _Outline Source_ is _Stencil_. The stencil in question is the depth/stencil buffer. 
 
@@ -101,6 +99,8 @@ Used for the distance from the target value (1 if using a render target or the s
 
 # Stencil Groups
 Each stencil group represents individual stencil values. When grouped and used, the first value in the group is what all the values in the group will be set to. Example: group [1, 2, 5, 7] and [3, 6, 9, 10] any pixels with a stencil value represented by these groups will be set to 1 and 3 respectively.
+
+***
 
 # v1.1 Settings
 
