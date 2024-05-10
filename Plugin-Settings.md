@@ -5,17 +5,11 @@
 # Enable
 Global enable for the plugin.
 
-***
-
 # Automatic Resize
 Automatically resize the distance field render target. Can alternatively use the [UpdateResolution](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Blueprint-Functions#update-resolution) function found in the subsystem or if in the editor, the [refresh icon](https://github.com/RyanSweeney987/distance-field-outline-docs/wiki/Editor#refresh-render-targets) in the top right
 
-***
-
 # Active Stencil Check
 Runs an extra pass to automatically detect what stencils are present in the viewport. Distance Fields that use a render target as a source are exempt from this.
-
-***
 
 # Distance Field Configs
 This array sets up which stencils to use and what kind of outline type is required.
@@ -38,8 +32,6 @@ Whether or not to use a specified stencil group.
 
 ### -- Stencil (Group) Index
 The index of the stencil to use or the index of the stencil group if enabled.
-
-***
 
 ## - Render Target Source Config
 Shown if _Outline Source_ is _Render Target_. The render target is a render target asset that can be selected in the content window.
@@ -65,8 +57,6 @@ Distance Field - outline is the core purpose of this plugin.
 Every Frame - updates the distance fields on every frame that gets rendered.
 Target Frame Rate - updates based on the target frame rate in seconds. This is calculated based on the render pass and only runs an update when the current elapsed time is greater than the target rate.
 On Demand - requires an update request. More useful for offline situations or any situation where the update might not occur more than once a second.
-
-***
 
 ## - Distance Field Config
 Shown only if _Outline Type_ is _Distance Field_. The general configuration settings for a distance field outline.
@@ -109,7 +99,7 @@ How to sample the downscaled texture during the initial outline (distance field 
 #### --- Scaling Threshold
 Used for the distance from the target value (1 if using a render target or the stencil value if using the stencil buffer as a source) both above and below. Can shift the edge inwards or outwards.
 
-# - Stencil Groups
+# Stencil Groups
 Each stencil group represents individual stencil values. When grouped and used, the first value in the group is what all the values in the group will be set to. Example: group [1, 2, 5, 7] and [3, 6, 9, 10] any pixels with a stencil value represented by these groups will be set to 1 and 3 respectively.
 
 # v1.1 Settings
