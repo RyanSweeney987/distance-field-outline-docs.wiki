@@ -1,4 +1,8 @@
-# 1.2 - In Development - Targeted Mid May 2024
+# 1.2.1 - Hotfix
+* Fix issue caused by test compute shader when packaging project.
+* Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming
+
+# 1.2 - Released
 * Added automatic toggling of render passes based on the stencil values existing in the frame - Active Stencil Check
 * Added checkerboard rendering as an optimisation method (works similar to Half JFA but less aggressive) - improves performance at the cost of accuracy
 * Added process mask to distance field output texture to help improve the performance of post-process materials
