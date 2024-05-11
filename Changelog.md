@@ -1,6 +1,7 @@
 # 1.2.1 - Hotfix
 * Fix issue caused by test compute shader when packaging project.
-* Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming
+* Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming.
+* Forgot to update the text shown in the plugin's settings, updating.
 
 # 1.2 - Released
 * Added automatic toggling of render passes based on the stencil values existing in the frame - Active Stencil Check
