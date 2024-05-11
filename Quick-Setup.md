@@ -12,6 +12,19 @@ Once enabled, you can set it up by going to Edit > Project Settings > Plugins > 
 
 The following settings are used by the example materials that come with the plugin - copy and paste these into your DefaultPlugin.ini file
 
+For v1.2
+`
+[/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
+bEnable=True
+bAutomaticResize=False
+bActiveStencilCheck=False
++DistanceFieldConfigs=(bEnable=True,OutlineSource=Stencil,StencilSourceConfig=(bUseStencilGroup=False,StencilIndex=1),RenderTargetSourceConfig=(SourceTexture=None,ProcessMaskSourceTexture=None),OutlineType=DistanceField,UpdateFrequency=EveryFrame,TargetFrameRate=60.000000,DistanceFieldConfig=(ExtraPasses=0,bSmoothPass=False,ProcessMaskSize=PMS_Disabled,MaxPixelDistance=PX_Full,OptimisationMethod=None,ScalingConfig=(DownsampleScale=1.000000,ScalingSampleFilter=Nearest,SamplingThreshold=0.500000)))
++DistanceFieldConfigs=(bEnable=True,OutlineSource=Stencil,StencilSourceConfig=(bUseStencilGroup=False,StencilIndex=2),RenderTargetSourceConfig=(SourceTexture=None,ProcessMaskSourceTexture=None),OutlineType=Simple,UpdateFrequency=EveryFrame,TargetFrameRate=60.000000,DistanceFieldConfig=(ExtraPasses=0,bSmoothPass=False,ProcessMaskSize=PMS_Disabled,MaxPixelDistance=PX_Simple,OptimisationMethod=None,ScalingConfig=(DownsampleScale=1.000000,ScalingSampleFilter=Nearest,SamplingThreshold=0.500000)))
++DistanceFieldConfigs=(bEnable=True,OutlineSource=Stencil,StencilSourceConfig=(bUseStencilGroup=False,StencilIndex=3),RenderTargetSourceConfig=(SourceTexture=None,ProcessMaskSourceTexture=None),OutlineType=DistanceField,UpdateFrequency=EveryFrame,TargetFrameRate=60.000000,DistanceFieldConfig=(ExtraPasses=0,bSmoothPass=False,ProcessMaskSize=PMS_Disabled,MaxPixelDistance=PX_Full,OptimisationMethod=None,ScalingConfig=(DownsampleScale=1.000000,ScalingSampleFilter=Nearest,SamplingThreshold=0.500000)))
++DistanceFieldConfigs=(bEnable=True,OutlineSource=Stencil,StencilSourceConfig=(bUseStencilGroup=False,StencilIndex=0),RenderTargetSourceConfig=(SourceTexture=None,ProcessMaskSourceTexture=None),OutlineType=DistanceField,UpdateFrequency=EveryFrame,TargetFrameRate=60.000000,DistanceFieldConfig=(ExtraPasses=0,bSmoothPass=False,ProcessMaskSize=PMS_2,MaxPixelDistance=PX_2,OptimisationMethod=None,ScalingConfig=(DownsampleScale=1.000000,ScalingSampleFilter=Nearest,SamplingThreshold=0.500000)))
+`
+
+For v1.1
 `
 [/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
 bEnable=True
