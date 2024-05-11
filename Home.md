@@ -1,5 +1,7 @@
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Distance_Field_Logo_B.jpeg)
 
+# INFORMATION HERE MAY BE DEPRECATED - UPDATING IT IS ONGOING
+
 # Introduction
 This is the official documentation for the Distance Field Outlines plugin available on the Epic Marketplace. Here you can find information on the setup and usage of the plugin as well as future development plans.
 
