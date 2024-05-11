@@ -13,6 +13,7 @@ Once enabled, you can set it up by going to Edit > Project Settings > Plugins > 
 The following settings are used by the example materials that come with the plugin - copy and paste these into your DefaultPlugin.ini file
 
 For v1.2
+
 `
 [/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
 bEnable=True
@@ -25,6 +26,7 @@ bActiveStencilCheck=False
 `
 
 For v1.1
+
 `
 [/Script/DistanceFieldOutlineSettings.DistanceFieldOutlineSettings]
 bEnable=True
