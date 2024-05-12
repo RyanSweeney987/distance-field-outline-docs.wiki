@@ -2,6 +2,7 @@
 * Fix issue caused by test compute shader when packaging game.
 * Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming.
 * Forgot to update the text shown in the plugin's settings, updating.
+* Added better error checking in blueprint function library
 
 # 1.2 - Released
 * Added automatic toggling of render passes based on the stencil values existing in the frame - Active Stencil Check
