@@ -1,4 +1,4 @@
-# 1.2.1 - Hotfix
+# 1.2.1 - Patch - In Development
 * Fix issue caused by test compute shader when packaging game.
 * Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming.
 * Forgot to update the text shown in the plugin's settings, updating.
