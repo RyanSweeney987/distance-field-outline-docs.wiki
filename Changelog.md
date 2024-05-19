@@ -1,5 +1,9 @@
-# 1.2.1 - Patch - In Development
-* Fix issue caused by test compute shader when packaging game.
+# 1.2.2 - Patch - In Development
+* Fixed issue with process mask not working properly with halfJFA
+* Optimised checkerboard JFA pass
+
+# 1.2.1 - Patch - Released
+* Fixed issue caused by test compute shader when packaging game.
 * Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming.
 * Forgot to update the text shown in the plugin's settings, updating.
 * Added better error checking in blueprint function library
