@@ -1,7 +1,7 @@
 Calculating the Distance Field is rather expensive, as such I've added a few ways to optimise the process.
 
 # V 1.2
-In progress
+In progress - to see the spreadsheet containing the data visit the following link - [Google Sheets](https://docs.google.com/spreadsheets/d/1L-yHCDlJGZSLwrS7brO57F5WEoY24rREpn5g8wK59BM/edit?usp=sharing)
 
 # V 1.1
 
