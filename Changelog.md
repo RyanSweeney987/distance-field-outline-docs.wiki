@@ -1,6 +1,7 @@
-# 1.2.2 - Patch - In Development
+# 1.2.2 - Patch - Released
 * Fixed issue with process mask not working properly with halfJFA
 * Optimised checkerboard JFA pass
+* Improved Active Stencil Check reliability
 
 # 1.2.1 - Patch - Released
 * Fixed issue caused by test compute shader when packaging game.
