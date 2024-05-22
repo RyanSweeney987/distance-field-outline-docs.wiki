@@ -1,3 +1,6 @@
+# 1.2.3 - Patch - In Development
+* Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
+
 # 1.2.2 - Patch - Released
 * Fixed issue with process mask not working properly with halfJFA
 * Optimised checkerboard JFA pass
