@@ -1,6 +1,7 @@
 # 1.2.3 - Patch - In Development
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
 * Fixed issue causing the render target source to fail validation, meaning it wouldn't go through the distance field passes
+* Improved simple outline distance field result
 
 # 1.2.2 - Patch - Released
 * Fixed issue with process mask not working properly with halfJFA
