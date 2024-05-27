@@ -1,8 +1,11 @@
+# 1.3 - Planning
+* Add an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
+* Add an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth
+
 # 1.2.3 - Patch - In Development
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
 * Fixed issue causing the render target source to fail validation, meaning it wouldn't go through the distance field passes
 * Added option to DFO custom material expression to have a 1px offset when choosing outside/inside only
-* Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking
 
 # 1.2.2 - Patch - Released
 * Fixed issue with process mask not working properly with halfJFA
