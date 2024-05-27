@@ -2,6 +2,7 @@
 * Add an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
 * Add an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth
 * Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
+* See if there's a way to compromise between TAA jittering and the Blendable Location set in the PP material
 
 # 1.2.3 - Patch - In Development
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
