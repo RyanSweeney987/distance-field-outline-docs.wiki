@@ -6,6 +6,7 @@
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
 * Fixed issue causing the render target source to fail validation, meaning it wouldn't go through the distance field passes
 * Added option to DFO custom material expression to have a 1px offset when choosing outside/inside only
+* Changed shaders to include the entire stencil regardless of process mask
 
 # 1.2.2 - Patch - Released
 * Fixed issue with process mask not working properly with halfJFA
