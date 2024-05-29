@@ -4,7 +4,7 @@
 * Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
 * See if there's a way to compensate for TAA jittering and the Blendable Location set in the PP material
 
-# 1.2.4 - Patch - Held just in case
+# 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
 * Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
 
