@@ -4,7 +4,11 @@
 * Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
 * See if there's a way to compensate for TAA jittering and the Blendable Location set in the PP material
 
-# 1.2.3 - Patch - In Development
+# 1.2.4 - Patch - Held just in case
+* Fixed issue with material expression causing a crash
+* Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
+
+# 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
 * Fixed issue causing the render target source to fail validation, meaning it wouldn't go through the distance field passes
 * Added option to DFO custom material expression to have a 1px offset when choosing outside/inside only
