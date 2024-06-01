@@ -3,11 +3,11 @@
 * Add an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth
 * Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
 * See if there's a way to compensate for TAA jittering and the Blendable Location set in the PP material
-* See if there's a way to detect what kind of window is rendering - material preview, thumbnail (there is but it never returns true) etc.
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
 * Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
+* No longer runs the DF passes for viewports like editor previews
 
 # 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
