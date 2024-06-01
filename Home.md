@@ -30,8 +30,8 @@ Regarding how the plugin works, it creates a custom render pass that starts just
 
 # Demo
 Windows will complain about the exe present in the demo. Be sure to scan the extracted folder with anti-virus/malware software to double-check.
-[v1.2.4 - Download ZIP from Mega](https://mega.nz/file/868ExRZK#UN4qKcrIiF7ux-zttDWU7zaY_FoHoxZJ4YJ3QK6zVc4)
-[v1.1 - Download ZIP from Mega](https://mega.nz/file/BydnTTAD#2dwrfuCcnLax8lwi_Hc7nqpio-AW_7KzEhvM8MJigXU)
+* [v1.2.4 - Download ZIP from Mega](https://mega.nz/file/868ExRZK#UN4qKcrIiF7ux-zttDWU7zaY_FoHoxZJ4YJ3QK6zVc4)
+* [v1.1 - Download ZIP from Mega](https://mega.nz/file/BydnTTAD#2dwrfuCcnLax8lwi_Hc7nqpio-AW_7KzEhvM8MJigXU)
 
 
 # Sources
