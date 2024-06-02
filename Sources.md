@@ -5,3 +5,5 @@ Here is a list (probably incomplete) of the various sources that helped me creat
 * [SHADEUP](https://unreal.shadeup.dev/)
 * [Using SceneViewExtension to Extend the Rendering System](https://forums.unrealengine.com/t/using-sceneviewextension-to-extend-the-rendering-system/600098)
 * [UE View Extensions](https://itscai.us/blog/post/ue-view-extensions/)
+* [Github Shader](https://github.com/leapmotion/AppExperiments/blob/master/Assets/AppModules/ScreenSpaceDistanceField/ScreenSpaceDistanceField.shader)
+* [Quest for Very Wide Outlines](https://bgolus.medium.com/the-quest-for-very-wide-outlines-ba82ed442cd9)
