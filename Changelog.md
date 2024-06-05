@@ -3,7 +3,8 @@
 * Add an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth
 * Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
 * See if there's a way to compensate for TAA jittering and the Blendable Location set in the PP material
-* Add anti-aliasing to the JFA prep and simple outlines to provide smoother outlines - better quality at cost of performance
+* Add anti-aliasing to the JFA prep and simple outlines to provide smoother outlines - better quality at the cost of performance
+* Add optimisation for simple outlines that extracts all outlines in a single pass for bitmask stencils
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
