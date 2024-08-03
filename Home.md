@@ -24,9 +24,8 @@ Regarding how the plugin works, it creates a custom render pass that starts just
 * Investigate supportability for 5.0, 5.1
 * Test for all platforms.
 * Move to FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
-* Move to FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field from non-texture use cases.
-* Investigate temporability
-* Investigate usage of edge detection filter on stencil before outline is generated
+* Move to FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
+* Implement anti-aliasing to improve edge quality
 
 # Demo
 Windows will complain about the exe present in the demo. Be sure to scan the extracted folder with anti-virus/malware software to double-check.
