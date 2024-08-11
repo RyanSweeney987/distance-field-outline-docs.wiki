@@ -2,14 +2,15 @@
 * Add an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
 * Add an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth
 * Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
-* See if there's a way to compensate for TAA jittering and the Blendable Location set in the PP material
-* Add anti-aliasing to the JFA prep and simple outlines to provide smoother outlines - better quality at the cost of performance
 * Add optimisation for simple outlines that extracts all outlines in a single pass for bitmask stencils
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
 * Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
 * No longer runs the DF passes for viewports like editor previews
+* Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
+* Implemented anti-aliasing for simple outlines
+* TODO: Implement anti-aliasing for the Distance Field outlines
 
 # 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
