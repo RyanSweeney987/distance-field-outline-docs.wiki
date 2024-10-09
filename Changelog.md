@@ -10,7 +10,11 @@
 * No longer runs the DF passes for viewports like editor previews
 * Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
 * Implemented anti-aliasing for simple outlines
-* TODO: Implement anti-aliasing for the Distance Field outlines
+* TODO: Implement anti-aliasing for the Distance Field outlines to improve overall edge
+* TODO: Support UE5.5
+* TODO: Add an optional pass that allows the dev to run a pass that creates the outlines using a material asset and renders it to a render target
+* TODO: Add option to run a single AA pass on a the outlines pass, rendering the result to the same render target
+
 
 # 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
