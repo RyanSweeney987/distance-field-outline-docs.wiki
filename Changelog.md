@@ -1,20 +1,20 @@
-# 1.3 - Planning
-* Add an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
-* Add an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth
-* Add an option to consider depth - this will output a partial distance field if object is partially blocked by a non-stencil object
-* Add optimisation for simple outlines that extracts all outlines in a single pass for bitmask stencils
+# Future Development
+* Investigate supportability for 5.0, 5.1
+* Test for all platforms.
+* Move to FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
+* Move to FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
+* Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
+* Investigate an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
+* Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
+* Investigate potential optimisation for simple outlines that extracts all outlines in a single pass for bitmask stencils
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
 * Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
 * No longer runs the DF passes for viewports like editor previews
 * Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
-* Implemented anti-aliasing for simple outlines
-* TODO: Implement anti-aliasing for the Distance Field outlines to improve overall edge
+* Implemented anti-aliasing pass for a material - you use the material to render your outlines
 * TODO: Support UE5.5
-* TODO: Add an optional pass that allows the dev to run a pass that creates the outlines using a material asset and renders it to a render target
-* TODO: Add option to run a single AA pass on a the outlines pass, rendering the result to the same render target
-
 
 # 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
