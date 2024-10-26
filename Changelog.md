@@ -8,7 +8,7 @@
 * Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
 * Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
 * Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
-* Investigate a way to add alternative AA methods (post-process AA types like FXAA, MLAA, SMAA etc.)
+* Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
 * Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
 * Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations).
 
