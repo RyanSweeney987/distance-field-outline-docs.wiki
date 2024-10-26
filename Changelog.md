@@ -19,9 +19,9 @@
 * Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
 * Implemented anti-aliasing pass for a material - you use the material to render your outlines - then use the result in your post-process materials - CMAA2 is the AA algorithm used - https://www.intel.com/content/www/us/en/developer/articles/technical/conservative-morphological-anti-aliasing-20.html
 * Updated PixelDistanceMaterialExpression to allow the choice between constant pixel distance or a relative screen percentage distance
-* TODO: Fix AA issues with alpha channel
-* TODO: Add material node for easier access to anti-aliased outline material
+* Added material node for easier access to anti-aliased outline material
 * Added support for UE5.5
+* TODO: Fix AA issues with alpha channel
 
 # 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
