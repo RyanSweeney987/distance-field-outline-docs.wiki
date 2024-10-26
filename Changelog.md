@@ -1,8 +1,8 @@
 # Future Development
 * Investigate supportability for 5.0, 5.1
 * Test for all platforms.
-* Move to FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
-* Move to FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
+* Make FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
+* Make FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
 * Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
 * Investigate an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 * Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
@@ -10,7 +10,8 @@
 * Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
 * Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
 * Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
-* Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations).
+* Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
+* Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
