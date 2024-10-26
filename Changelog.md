@@ -13,7 +13,7 @@
 * Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
 * No longer runs the DF passes for viewports like editor previews
 * Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
-* Implemented anti-aliasing pass for a material - you use the material to render your outlines
+* Implemented anti-aliasing pass for a material - you use the material to render your outlines - then use the result in your post-process materials
 * TODO: Support UE5.5
 
 # 1.2.3 - Patch - Released
