@@ -6,14 +6,21 @@
 * Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
 * Investigate an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 * Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
-* Investigate potential optimisation for simple outlines that extracts all outlines in a single pass for bitmask stencils
+* Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
+* Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
+* Investigate a way to add alternative AA methods (post-process AA types like FXAA, MLAA, SMAA etc.)
+* Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
+* Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required.
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
 * Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
 * No longer runs the DF passes for viewports like editor previews
 * Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
-* Implemented anti-aliasing pass for a material - you use the material to render your outlines - then use the result in your post-process materials
+* Implemented anti-aliasing pass for a material - you use the material to render your outlines - then use the result in your post-process materials - CMAA2 is the AA algorithm used - https://www.intel.com/content/www/us/en/developer/articles/technical/conservative-morphological-anti-aliasing-20.html
+* TODO: Fix AA issues with alpha channel
+* TODO: Fix deprecation warnings
+* TODO: Add material node for easier access to anti-aliased outline material
 * TODO: Support UE5.5
 
 # 1.2.3 - Patch - Released
