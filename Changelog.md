@@ -22,7 +22,6 @@
 * Updated PixelDistanceMaterialExpression to allow the choice between constant pixel distance or a relative screen percentage distance
 * Added material node for easier access to anti-aliased outline material
 * Added support for UE5.5
-* TODO: Fix AA issues with alpha channel
 
 # 1.2.3 - Patch - Released
 * Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
