@@ -12,6 +12,7 @@
 * Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
 * Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
 * Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
+* Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
