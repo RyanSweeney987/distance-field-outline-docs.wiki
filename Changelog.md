@@ -14,7 +14,7 @@
 > - Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
 > - Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
-**1.2.4 - Patch - In Development**
+**1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
 > - Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
 > - No longer runs the DF passes for viewports like editor previews
