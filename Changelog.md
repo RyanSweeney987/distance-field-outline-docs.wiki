@@ -1,18 +1,18 @@
-# Future Development
-* Investigate supportability for 5.0, 5.1
-* Test for all platforms.
-* Make FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
-* Make FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
-* Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
-* Investigate an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
-* Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
-* Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
-* Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
-* Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
-* Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
-* Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
-* Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
-* Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
+**Future Development**
+> - Investigate supportability for 5.0, 5.1
+> - Test for all platforms.
+> - Make FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
+> - Make FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
+> - Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
+> - Investigate an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
+> - Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
+> - Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
+> - Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
+> - Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
+> - Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
+> - Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
+> - Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
+> - Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
 # 1.2.4 - Patch - In Development
 * Fixed issue with material expression causing a crash
@@ -24,55 +24,55 @@
 * Added material node for easier access to anti-aliased outline material
 * Added support for UE5.5
 
-# 1.2.3 - Patch - Released
-* Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
-* Fixed issue causing the render target source to fail validation, meaning it wouldn't go through the distance field passes
-* Added option to DFO custom material expression to have a 1px offset when choosing outside/inside only
-* Changed shaders to include the entire stencil regardless of process mask
+**1.2.3 - Patch - Released**
+> - Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
+> - Fixed issue causing the render target source to fail validation, meaning it wouldn't go through the distance field passes
+> - Added option to DFO custom material expression to have a 1px offset when choosing outside/inside only
+> - Changed shaders to include the entire stencil regardless of process mask
 
-# 1.2.2 - Patch - Released
-* Fixed issue with process mask not working properly with halfJFA
-* Optimised checkerboard JFA pass
-* Improved Active Stencil Check reliability
+**1.2.2 - Patch - Released**
+> - Fixed issue with process mask not working properly with halfJFA
+> - Optimised checkerboard JFA pass
+> - Improved Active Stencil Check reliability
 
-# 1.2.1 - Patch - Released
-* Fixed issue caused by test compute shader when packaging game.
-* Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming.
-* Forgot to update the text shown in the plugin's settings, updating.
-* Added better error checking in blueprint function library
+**1.2.1 - Patch - Released**
+> - Fixed issue caused by test compute shader when packaging game.
+> - Warning for No Distance Field Resource present will only show once in the log rather than every frame - to avoid spamming.
+> - Forgot to update the text shown in the plugin's settings, updating.
+> - Added better error checking in blueprint function library
 
-# 1.2 - Released
-* Added automatic toggling of render passes based on the stencil values existing in the frame - Active Stencil Check
-* Added checkerboard rendering as an optimisation method (works similar to Half JFA but less aggressive) - improves performance at the cost of accuracy
-* Added process mask to distance field output texture to help improve the performance of post-process materials
-* Always creates an outline (smallest level of process mask) process mask, this improves performance on all simple outlines and initial outline pass for the JFA
-* Refactored the process mask creation to improve maintainability
-* Added option to scale the render target down to 1% of the base resolution - improves performance at the cost of quality
-* Added option to specify a group of stencils that can be merged for a single distance field outline
-* Supports UE 5.4
-* Added option to use a render target instead of a stencil as a source
-* Can now render every frame, at a targeted frame rate or completely on demand
-* Improved example materials making them simpler
+**1.2 - Released**
+> - Added automatic toggling of render passes based on the stencil values existing in the frame - Active Stencil Check
+> - Added checkerboard rendering as an optimisation method (works similar to Half JFA but less aggressive) - improves performance at the cost of accuracy
+> - Added process mask to distance field output texture to help improve the performance of post-process materials
+> - Always creates an outline (smallest level of process mask) process mask, this improves performance on all simple outlines and initial outline pass for the JFA
+> - Refactored the process mask creation to improve maintainability
+> - Added option to scale the render target down to 1% of the base resolution - improves performance at the cost of quality
+> - Added option to specify a group of stencils that can be merged for a single distance field outline
+> - Supports UE 5.4
+> - Added option to use a render target instead of a stencil as a source
+> - Can now render every frame, at a targeted frame rate or completely on demand
+> - Improved example materials making them simpler
 
 ----- (POTENTIALLY) BREAKING CHANGES -----
-* Changes to config settings include the name along with more values - Fix: Recreate settings
-* Removed Single In, Single Out and Double. Replaced with Simple. To get Single In, Out or Double use OutlineSide on the Distance Field Material node. - Fix: Recreate material node
-* Changed DistanceFieldSide in the Distance Field Material node to OutlineSide. May cause errors. - Fix: Recreate material node
+> - Changes to config settings include the name along with more values - Fix: Recreate settings
+> - Removed Single In, Single Out and Double. Replaced with Simple. To get Single In, Out or Double use OutlineSide on the Distance Field Material node. - Fix: Recreate material node
+> - Changed DistanceFieldSide in the Distance Field Material node to OutlineSide. May cause errors. - Fix: Recreate material node
 
 ----- INVESTIGATE -----
-* If there are any issues with motion blur and the motion vector buffer - Ghosting caused by TAA
+> - If there are any issues with motion blur and the motion vector buffer - Ghosting caused by TAA
 
 ----- EXPERIMENTING -----
-* Preprocess the depth for the stencil with an edge detection kernel so that any internal lines may be found - would require new passes
+> - Preprocess the depth for the stencil with an edge detection kernel so that any internal lines may be found - would require new passes
 
 
 -------------------------------------------------------------------------------------------
 
-# 1.1 - Released
-* Added optimisations, Max Process Distance & Half JFA
-* Added more BP functions to change the settings from the game thread
+**1.1 - Released**
+> - Added optimisations, Max Process Distance & Half JFA
+> - Added more BP functions to change the settings from the game thread
 
 -------------------------------------------------------------------------------------------
 
-# 1.0
-Initial release-ready product
+**1.0**
+> - Initial release-ready product
