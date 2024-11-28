@@ -14,15 +14,15 @@
 > - Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
 > - Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
-# 1.2.4 - Patch - In Development
-* Fixed issue with material expression causing a crash
-* Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
-* No longer runs the DF passes for viewports like editor previews
-* Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
-* Implemented anti-aliasing pass for a material - you use the material to render your outlines - then use the result in your post-process materials - CMAA2 is the AA algorithm used - https://www.intel.com/content/www/us/en/developer/articles/technical/conservative-morphological-anti-aliasing-20.html
-* Updated PixelDistanceMaterialExpression to allow the choice between constant pixel distance or a relative screen percentage distance
-* Added material node for easier access to anti-aliased outline material
-* Added support for UE5.5
+**1.2.4 - Patch - In Development**
+> - Fixed issue with material expression causing a crash
+> - Fixed issue with stencil being blocked by process mask on non-check or non-half JFA modes
+> - No longer runs the DF passes for viewports like editor previews
+> - Improved memory usage of the Active Stencil Check with bit-packing (very minor speed improvement)
+> - Implemented anti-aliasing pass for a material - you use the material to render your outlines - then use the result in your post-process materials - CMAA2 is the AA algorithm used - https://www.intel.com/content/www/us/en/developer/articles/technical/conservative-morphological-anti-aliasing-20.html
+> - Updated PixelDistanceMaterialExpression to allow the choice between constant pixel distance or a relative screen percentage distance
+> - Added material node for easier access to anti-aliased outline material
+> - Added support for UE5.5
 
 **1.2.3 - Patch - Released**
 > - Fixed issue with process mask not working properly with checkJFA - I done goofed, I think what I ended up doing was adding a change to the wrong shader function, the check and half JFA methods should've been fine with the process mask...
