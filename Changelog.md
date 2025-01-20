@@ -15,13 +15,13 @@
 > - Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
 **1.3 - Major Update - In Development**
-> - Implement FHA method of generating DFs - much faster but more errors (look at error correction at cost of performance)
-> - Add ability option to "subtract" from outline or stencil based on depth
-> - Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport) and some performance metrics like how long it takes for the entire DF pass in microseconds
-> - Investigate issue with no stencils present on screen causing glitchy artifacts
-> - Move documentation to WikiBooks
-> - Add more example materials
-> - Add ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
+> - TODO: Implement FHA method of generating DFs - much faster but more errors (look at error correction at cost of performance)
+> - TODO: Add ability option to "subtract" from outline or stencil based on depth
+> - TODO: Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport) and some performance metrics like how long it takes for the entire DF pass in microseconds
+> - TODO: Move documentation to WikiBooks
+> - TODO: Add more example materials
+> - TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
+> - TODO: Add ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
