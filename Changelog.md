@@ -15,7 +15,7 @@
 > - Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
 **1.3 - Major Update - In Development**
-> - TODO: Implement FHA method of generating DFs - up to 4x faster but has significant errors (look at error correction at cost of performance)
+> - TODO: Implement FHA method of generating DFs - up to 2x (was 4x but with lots of errors) faster but has significant errors (look at error correction at cost of performance)
 > - TODO: Add ability option to "subtract" from outline or stencil based on depth
 > - TODO: Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport) and some performance metrics like how long it takes for the entire DF pass in microseconds
 > - TODO: Move documentation to WikiBooks
