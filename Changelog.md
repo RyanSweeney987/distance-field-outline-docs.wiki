@@ -4,15 +4,9 @@
 > - Make FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
 > - Make FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
 > - Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
-> - Investigate an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
-> - Investigate an option to consider depth for bitmask stencils - this will output a partial distance field if object is partially blocked by a non-stencil object
 > - Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
 > - Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
 > - Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
-> - Investigate a way to use AA to adjust the UV seed to "smooth" the edges for use in the JFA passes
-> - Investigate the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
-> - Investigate if possible to add debug views for distance field outline, simple outline, all available process mask levels, outline material and anti-aliased outline
-> - Add the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 
 **1.3 - Major Update - In Development**
 > - TODO: Implement FHA method of generating DFs - up to 2x (was 4x but with lots of errors) faster but has significant errors (look at error correction at cost of performance)
@@ -23,6 +17,9 @@
 > - TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
 > - TODO: Add ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
 > - TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
+> - INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
+> - INVESTIGATE: the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
+> - INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
