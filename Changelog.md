@@ -22,6 +22,7 @@
 > - TODO: Add more example materials
 > - TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
 > - TODO: Add ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
+> - TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
