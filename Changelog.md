@@ -17,6 +17,7 @@
 > - TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
 > - TODO: Add ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
 > - TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
+> - TODO: Refactor existing parts to make things easier to maintain
 > - INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 > - INVESTIGATE: the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 > - INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
