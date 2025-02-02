@@ -1,6 +1,7 @@
 TEMPORARY DOCUMENTATION - Will have proper documentation when everything is moved to GitBook
 
 For your outline material. Make sure it's set up like so
+
 ![406502618-def96083-fb87-40da-b798-3605b4568618](https://github.com/user-attachments/assets/3c849b85-f9b3-4415-9421-699be7336a66)
 
 And then you can have any kind of outline like normal for example:
