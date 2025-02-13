@@ -22,6 +22,9 @@
 > - INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 > - INVESTIGATE: the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets
 > - INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
+> - TODO: Add ability to name resource (will be used for the editor side of things)
+> - TODO: Add ability to specify where resources get saved to (all resources, not individually)
+> - INVESTIGATE: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
