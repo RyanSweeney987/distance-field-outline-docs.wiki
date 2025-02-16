@@ -25,6 +25,7 @@
 > - TODO: Add ability to name resource (will be used for the editor side of things)
 > - TODO: Add ability to specify where resources get saved to (all resources, not individually)
 > - INVESTIGATE: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
+> - TODO: Add debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
