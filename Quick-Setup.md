@@ -25,6 +25,19 @@ bActiveStencilCheck=False
 +DistanceFieldConfigs=(bEnable=True,OutlineSource=Stencil,StencilSourceConfig=(bUseStencilGroup=False,StencilIndex=0),RenderTargetSourceConfig=(SourceTexture=None,ProcessMaskSourceTexture=None),OutlineType=DistanceField,UpdateFrequency=EveryFrame,TargetFrameRate=60.000000,DistanceFieldConfig=(ExtraPasses=0,bSmoothPass=False,ProcessMaskSize=PMS_2,MaxPixelDistance=PX_2,OptimisationMethod=None,ScalingConfig=(DownsampleScale=1.000000,ScalingSampleFilter=Nearest,SamplingThreshold=0.500000)))
 `
 
+If you have issues with the above, do the following.
+Create a new distance field config and set the first (0) index like so:
+![image](https://github.com/user-attachments/assets/db224836-e85a-418b-949e-41ff843a9959)
+
+Create another and set the second (1) index like so:
+![image](https://github.com/user-attachments/assets/63aadb12-1fd1-44fa-b15a-7dd90fb6e956)
+
+Create another and set the third (2) index like so:
+![image](https://github.com/user-attachments/assets/eda5e857-ee9e-454f-a8fe-56df3a590d69)
+
+Create another and set the fourth (3) index like so:
+![image](https://github.com/user-attachments/assets/bf14fbb4-525a-4a74-b010-d54bc044d371)
+
 For v1.1
 
 `
