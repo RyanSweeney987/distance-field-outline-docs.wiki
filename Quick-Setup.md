@@ -4,6 +4,14 @@
 
 ***
 
+Make sure the rendering settings are set appropriately. Custom Depth-Stencil Pass under Postprocessing needs to be set to Enabled with Stencil.
+![image](https://github.com/user-attachments/assets/b1ed6cdc-6718-4fff-999e-c47a54b90171)
+
+The Custom Depth with TemporalAA Jitter option may have a change in quality depending on if you're using TAA, TSR etc or FXAA
+
+
+***
+
 Once enabled, you can set it up by going to Edit > Project Settings > Plugins > Distance Field Outline. Ensuring it's enabled, add an element to the Distance Field Settings array. (Because this is older documentation, your screen may look different but it should fundamentally have the same things)
 
 ![](https://github.com/RyanSweeney987/distance-field-outline-docs/blob/main/Images/Project_Settings.png)
