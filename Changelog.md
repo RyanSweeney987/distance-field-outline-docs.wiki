@@ -1,31 +1,31 @@
 **Future Development**
-> - Investigate supportability for 5.0, 5.1
+> - ❔ Investigate supportability for 5.0, 5.1
 > - Test for all platforms.
 > - Make FREE plugin - Tool to take in a bitmask (black and white texture) and output a distance field texture.
 > - Make FREE plugin - Game thread ran compute shader that can take in an array of values to generate a distance field for non-texture use cases.
-> - Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
-> - Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
-> - Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
-> - Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
-> - Investigate the ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
-> - Investigate the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets - just require transient render targets
+> - ❔ Investigate an optional pass that will upscale the downsampled JFA and perform a JFA pass at the same time - this looks like it would take some reworking and a few extra passes
+> - ❔ Investigate potential optimisation for simple outlines that extract all outlines in a single pass for bitmask stencils
+> - ❔ Investigate adding the ability to add user custom shader (code-based) for the material outline rendering for the AA pass
+> - ❔ Investigate a way to add alternative AA methods by the user (post-process AA types like FXAA, MLAA, SMAA etc.)
+> - ❔ Investigate the ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
+> - ❔ Investigate the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets - just require transient render targets
 
 **1.3 - Major Update - In Development**
-> - Implemented FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors
-> - Implemented ability to name resource (will be used for the editor side of things)
-> - Implemented ability to specify where resources get saved to (all resources, not individually)
-> - IN PROGRESS: Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport)
-> - IN PROGRESS: Move documentation to GitBooks
-> - IN PROGRESS: Refactor existing parts to make things easier to maintain
-> - IN PROGRESS: Add ability option to "subtract" from outline or stencil based on depth
-> - TODO: Add option for extra passes on the FHA method to help deal with the errors at the cost of performance
-> - TODO: Add more example materials
-> - TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
-> - TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
-> - TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
-> - INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
-> - INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
-> - INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
+> - ✅ FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors
+> - ✅ Ability to name resource (will be used for the editor side of things)
+> - ✅ Ability to specify where resources get saved to (all resources, not individually)
+> - ✳️ IN PROGRESS: Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport)
+> - ✳️ IN PROGRESS: Move documentation to GitBooks
+> - ✳️ IN PROGRESS: Refactor existing parts to make things easier to maintain
+> - ✳️ IN PROGRESS: Add ability option to "subtract" from outline or stencil based on depth
+> - ❎ TODO: Add option for extra passes on the FHA method to help deal with the errors at the cost of performance
+> - ❎ TODO: Add more example materials
+> - ❎ TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
+> - ❎ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
+> - ❎ TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
+> - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
+> - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
+> - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
