@@ -26,6 +26,7 @@
 > - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 > - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
+> - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
