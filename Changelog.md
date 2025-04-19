@@ -27,6 +27,7 @@
 > - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
 > - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
+> - ❔ INVESTIGATE: Idea on improving performance of multiple distance fields by merging passes together - more calculation up front but fewer samples
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
