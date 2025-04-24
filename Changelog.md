@@ -23,6 +23,7 @@
 > - ❌ TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
 > - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
 > - ❌ TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
+> - ❌ TODO: Better stencil bitmask support
 > - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 > - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
