@@ -18,6 +18,7 @@ UE 5.2 | ✅
 UE 5.3 | ✅
 UE 5.4 | ✅
 UE 5.5 | ✅
+UE 5.6 | TODO
 
 *(\* Require code changes to be compatible, may not ever be supported )*
 
