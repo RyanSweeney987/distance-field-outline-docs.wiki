@@ -12,12 +12,12 @@ You can find the plugin on the Epic Marketplace [here](https://www.unrealengine.
 ## Compatible Engine Version
 Engine Version | Support
 -------------- | ----
-UE 5.0 | ❎*
-UE 5.1 | ❎*
-UE 5.2 | ✅
-UE 5.3 | ✅
-UE 5.4 | ✅
-UE 5.5 | ✅
+UE 5.0 | ❌*
+UE 5.1 | ❌*
+UE 5.2 | ✔️
+UE 5.3 | ✔️
+UE 5.4 | ✔️
+UE 5.5 | ✔️
 UE 5.6 | TODO
 
 *(\* Require code changes to be compatible, may not ever be supported )*
