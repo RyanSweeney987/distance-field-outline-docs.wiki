@@ -29,8 +29,9 @@
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
 > - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
 > - ❔ INVESTIGATE: Idea on improving performance of multiple distance fields by merging passes together - more calculation up front but fewer samples
-> - ❔ INVESTIGATE: Idea of temporal based speed up
+> - ❔ INVESTIGATE: Idea of temporal based speed up for distance fields
 > - ❔ INVESTIGATE: Way of directly incorporating user generated materials into the flow
+> - ❔ INVESTIGATE: Distance field creation speed up using existing downscale method
 
 **1.2.4 - Patch - Released**
 > - Fixed issue with material expression causing a crash
