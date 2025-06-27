@@ -14,10 +14,11 @@
 > - ✅ FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors
 > - ✅ Ability to name resource (will be used for the editor side of things)
 > - ✅ Ability to specify where resources get saved to (all resources, not individually)
+> - ✅ Add ability option to "subtract" from outline or stencil based on depth
 > - ✴️ IN PROGRESS: Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport)
 > - ✴️ IN PROGRESS: Move documentation to GitBooks
 > - ✴️ IN PROGRESS: Refactor existing parts to make things easier to maintain
-> - ✴️ IN PROGRESS: Add ability option to "subtract" from outline or stencil based on depth
+> - ✴️ IN PROGRESS: Small editor tool that allows the user to render materials, instance materials and render targets to UTexture or export as PNG
 > - ❌ TODO: Add option for extra passes on the FHA method to help deal with the errors at the cost of performance
 > - ❌ TODO: Add more example materials
 > - ❌ TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
