@@ -10,28 +10,33 @@
 > - ❔ Investigate the ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
 > - ❔ Investigate the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets - just require transient render targets
 
-**1.3 - Major Update - In Development**
+**1.3.3 - Minor Update (Outline/DF Quality) - Planned**
+> - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
+> - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
+
+**1.3.2 - Minor Update (Creation Wizard/Dialog) - Planned**
+> - ❌ TODO: Add more example materials
+> - ❌ TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
+> - ❔ INVESTIGATE: Way of directly incorporating user generated materials into the flow
+
+**1.3.1 - Minor Update (Editor Window) - Planned**
+> - ✅ Editor utility to bake Render Target, Material or Material Instance to a UTexture or PNG 
+> - ✴️ IN PROGRESS: Custom editor window that allows you to change settings, DF preview, etc.
+> - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
+
+**1.3 - Major Update (Refactor & Performance) - In Development**
 > - ✅ FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors
 > - ✅ Ability to name resource (will be used for the editor side of things)
 > - ✅ Ability to specify where resources get saved to (all resources, not individually)
 > - ✅ Add ability option to "subtract" from outline or stencil based on depth
-> - ✴️ IN PROGRESS: Investigate custom editor window, includes DF preview, outline material preview, stencil preview, group stencils preview etc., ability to adjust config there (can see what it does directly), ability to save rendered DF to a texture asset or PNG, ability to preview from viewport (view from camera in level instead of viewport)
 > - ✴️ IN PROGRESS: Move documentation to GitBooks
 > - ✴️ IN PROGRESS: Refactor existing parts to make things easier to maintain
-> - ✴️ IN PROGRESS: Small editor tool that allows the user to render materials, instance materials and render targets to UTexture or export as PNG
 > - ❌ TODO: Add option for extra passes on the FHA method to help deal with the errors at the cost of performance
-> - ❌ TODO: Add more example materials
-> - ❌ TODO: Add messages if certain settings aren't set ie: Custom Stencil with Depth
-> - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
-> - ❌ TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
-> - ❌ TODO: Better stencil bitmask support
+> - ❌ TODO: IMPORTANT - Add messages if certain settings aren't set ie: Custom Stencil with Depth 
 > - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 > - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
-> - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
-> - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
 > - ❔ INVESTIGATE: Idea on improving performance of multiple distance fields by merging passes together - more calculation up front but fewer samples
 > - ❔ INVESTIGATE: Idea of temporal based speed up for distance fields
-> - ❔ INVESTIGATE: Way of directly incorporating user generated materials into the flow
 > - ❔ INVESTIGATE: Distance field creation speed up using existing downscale method
 
 **1.2.4 - Patch - Released**
