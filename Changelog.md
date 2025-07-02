@@ -29,6 +29,7 @@
 > - ✅ Ability to name resource (will be used for the editor side of things)
 > - ✅ Ability to specify where resources get saved to (all resources, not individually)
 > - ✅ Add ability option to "subtract" from outline or stencil based on depth
+> - ✅ Refactor of asset management should fix reported issue [#4](../issues/4)
 > - ✴️ IN PROGRESS: Move documentation to GitBooks
 > - ✴️ IN PROGRESS: Refactor existing parts to make things easier to maintain
 > - ❌ TODO: 5.6 Support
