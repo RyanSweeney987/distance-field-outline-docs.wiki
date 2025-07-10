@@ -10,6 +10,9 @@
 > - ❔ Investigate the ability to render using a custom shader (C++ & HLSL) and directly render the outline to the post-process texture (/w AA if enabled)
 > - ❔ Investigate the ability to directly render to the post-process passes to reduce the overall number of passes and optionally remove the need to update render-target assets - just require transient render targets
 
+**2.0.0 - Advanced Outline Rebrand
+> - Implement more types of post-process based outlines in a pivot to a more general outline product
+
 **1.3.3 - Minor Update (Outline/DF Quality) - Planned**
 > - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
 > - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
