@@ -12,17 +12,19 @@
 
 **2.0.0 - Advanced Outline Rebrand
 > - Implement more types of post-process based outlines in a pivot to a more general outline product
+> - Dedicated outline material?
+> - Direct injection into certain passes?
 
-**1.3.3 - Minor Update (Outline/DF Quality) - Planned**
+**1.6 - Minor Update (Outline/DF Quality) - Planned**
 > - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
 > - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
 
-**1.3.2 - Minor Update (Creation Wizard/Dialog) - Planned**
+**1.5 - Minor Update (Creation Wizard/Dialog) - Planned**
 > - ❌ TODO: Add more example materials
 > - ❌ TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
 > - ❔ INVESTIGATE: Way of directly incorporating user generated materials into the flow
 
-**1.3.1 - Minor Update (Editor Window) - Planned**
+**1.4 - Minor Update (Editor Window) - Planned**
 > - ✅ Editor utility to bake Render Target, Material or Material Instance to a UTexture or PNG 
 > - ✴️ IN PROGRESS: Custom editor window that allows you to change settings, DF preview, etc.
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
@@ -33,14 +35,14 @@
 > - ✅ Ability to specify where resources get saved to (all resources, not individually)
 > - ✅ Add ability option to "subtract" from outline or stencil based on depth
 > - ✅ Refactor of asset management should fix reported issue [#4](../issues/4)
+> - ✅ Batching multiple simple and distance field outlines together, greatly improving performance for multiple outlines
 > - ✴️ IN PROGRESS: Move documentation to GitBooks
 > - ✴️ IN PROGRESS: Refactor existing parts to make things easier to maintain
+> - ✴️ IN PROGRESS: IMPORTANT - Add messages if certain settings aren't set ie: Custom Stencil with Depth 
 > - ❌ TODO: 5.6 Support
 > - ❌ TODO: Add option for extra passes on the FHA method to help deal with the errors at the cost of performance
-> - ❌ TODO: IMPORTANT - Add messages if certain settings aren't set ie: Custom Stencil with Depth 
 > - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 > - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
-> - ❔ INVESTIGATE: Idea on improving performance of multiple distance fields by merging passes together - more calculation up front but fewer samples
 > - ❔ INVESTIGATE: Idea of temporal based speed up for distance fields
 > - ❔ INVESTIGATE: Distance field creation speed up using existing downscale method
 
