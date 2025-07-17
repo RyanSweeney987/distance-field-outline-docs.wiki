@@ -15,21 +15,21 @@
 > - Dedicated outline material?
 > - Direct injection into certain passes?
 
-**1.6 - Minor Update (Outline/DF Quality) - Planned**
+**1.6 - (Outline/DF Quality) - Planned**
 > - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
 > - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
 
-**1.5 - Minor Update (Creation Wizard/Dialog) - Planned**
+**1.5 - (Creation Wizard/Dialog) - Planned**
 > - ❌ TODO: Add more example materials
 > - ❌ TODO: Procedural generation of example/quick setup materials - set up appropriate settings and generate the corresponding UMaterial at the same time with simple creation wizard - kind of like presets for Niagara
 > - ❔ INVESTIGATE: Way of directly incorporating user generated materials into the flow
 
-**1.4 - Minor Update (Editor Window) - Planned**
+**1.4 - (Editor Window) - Planned**
 > - ✅ Editor utility to bake Render Target, Material or Material Instance to a UTexture or PNG 
 > - ✴️ IN PROGRESS: Custom editor window that allows you to change settings, DF preview, etc.
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
 
-**1.3 - Major Update (Refactor & Performance) - In Development**
+**1.3 - (Refactor & Performance) - In Development**
 > - ✅ FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors
 > - ✅ Ability to name resource (will be used for the editor side of things)
 > - ✅ Ability to specify where resources get saved to (all resources, not individually)
