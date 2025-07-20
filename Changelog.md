@@ -18,6 +18,7 @@
 **1.6 - Outline/DF Quality - Planned**
 > - ❌ TODO: Modify CMAA2 to adjust the UV seed to "smooth" the edges for use in the JFA passes
 > - ❔ INVESTIGATE: Pixel art upscaling techniques on the source outline to improve quality
+> - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
 
 **1.5 - Creation Wizard/Dialog - Planned**
 > - ❌ TODO: Add more example materials
@@ -30,18 +31,19 @@
 > - ❔ INVESTIGATE: Debug visualisation for the level editor viewport - show distance field, stencil, process mask, outline material
 
 **1.3 - Refactor & Performance - In Development**
-> - ✅ FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors
-> - ✅ Ability to name resource (will be used for the editor side of things)
+> - ✅ FHA method of generating DFs - performance gains vary from 2x to 4x or 5x with errors (may drop in favour of optimised JFA using compute)
+> - ✅ Ability to name resource
 > - ✅ Ability to specify where resources get saved to (all resources, not individually)
 > - ✅ Add ability option to "subtract" from outline or stencil based on depth
 > - ✅ Refactor of asset management should fix reported issue [#4](../issues/4)
 > - ✅ Batching multiple simple and distance field outlines together, greatly improving performance for multiple outlines
+> - ✴️ IN PROGRESS: Replace fragment shaders with with Compute (figured out how to make compute faster than fragment shaders)
 > - ✴️ IN PROGRESS: Move documentation to GitBooks
 > - ✴️ IN PROGRESS: Refactor existing parts to make things easier to maintain
 > - ✴️ IN PROGRESS: IMPORTANT - Add messages if certain settings aren't set ie: Custom Stencil with Depth 
 > - ❌ TODO: 5.6 Support
 > - ❌ TODO: Add option for extra passes on the FHA method to help deal with the errors at the cost of performance
-> - ❔ INVESTIGATE: an option for filter on the depth/stencil buffer that will extract internal edges caused by significant differences in depth - edge detection on depth buffer within stencil
+
 > - ❔ INVESTIGATE: the merging of the AA edge detection phase with the outline edge detection phase to reduce the number of passes required (for simple outline only situations)
 > - ❔ INVESTIGATE: Idea of temporal based speed up for distance fields
 > - ❔ INVESTIGATE: Distance field creation speed up using existing downscale method
